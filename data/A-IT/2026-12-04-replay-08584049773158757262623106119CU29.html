@@ -1,0 +1,131 @@
+<style>
+body{background:#F5F4F0;font-family:-apple-system,'Malgun Gothic',sans-serif;}
+.wrap{max-width:100%;margin:0;padding:0;}
+.section{margin-bottom:16px;}
+.section-title{font-size:13px;font-weight:600;color:#2C2C2A;margin-bottom:8px;}
+.summary-card{background:#FCEBEB;border-left:4px solid #A32D2D;border-radius:0;padding:14px 16px;margin-bottom:16px;}
+.summary-label{font-size:11px;font-weight:600;color:#A32D2D;margin-bottom:6px;}
+.summary-body{font-size:15px;line-height:1.6;color:#501313;}
+.event-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;border-left:3px solid #888780;margin-bottom:8px;}
+.event-text{font-size:13px;line-height:1.6;color:#2C2C2A;}
+.event-text b{color:#A32D2D;}
+.insight-opportunity{background:#E1F5EE;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.insight-risk{background:#FCEBEB;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.insight-title{font-size:11px;font-weight:600;margin-bottom:4px;}
+.insight-opportunity .insight-title{color:#0F6E56;}
+.insight-risk .insight-title{color:#A32D2D;}
+.insight-content{font-size:13px;line-height:1.6;color:#2C2C2A;}
+.insight-risk b{color:#A32D2D;}
+.timeline{position:relative;padding-left:20px;margin-bottom:16px;}
+.timeline::before{content:'';position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:#D3D1C7;}
+.tl-item{position:relative;margin-bottom:12px;}
+.tl-item:last-child{margin-bottom:0;}
+.tl-dot{position:absolute;left:-20px;top:6px;width:14px;height:14px;border-radius:50%;}
+.tl-dot.short{background:#A32D2D;}
+.tl-dot.mid{background:#BA7517;}
+.tl-dot.long{background:#185FA5;}
+.tl-label{font-size:11px;font-weight:600;margin-bottom:3px;}
+.tl-label.short{color:#A32D2D;}
+.tl-label.mid{color:#BA7517;}
+.tl-label.long{color:#185FA5;}
+.tl-content{font-size:12px !important;line-height:1.5;border-radius:8px !important;padding:8px 10px !important;}
+.tl-content.short{background:#FCEBEB !important;color:#501313 !important;}
+.tl-content.mid{background:#FAEEDA !important;color:#633806 !important;}
+.tl-content.long{background:#E6F1FB !important;color:#0C447C !important;}
+.competitor-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;margin-bottom:16px;}
+.competitor-content{font-size:13px;color:#444441;line-height:1.6;}
+.competitor-content b{color:#A32D2D;}
+.impact-row{border-radius:10px;overflow:hidden;margin-bottom:8px;display:flex;flex-direction:column;}
+.impact-label{width:100%;box-sizing:border-box;padding:8px 12px;text-align:left;font-size:11px;font-weight:600;}
+.impact-label.short{background:#FAEEDA;color:#854F0B;}
+.impact-label.mid{background:#E6F1FB;color:#0C447C;}
+.impact-label.ai{background:#EEEDFE;color:#3C3489;}
+.impact-content{background:#F1EFE8;flex:1;padding:10px 12px;font-size:13px;line-height:1.6;color:#2C2C2A;}
+.impact-content b{color:#A32D2D;}
+.source-note{font-size:11px;color:#888780;margin-bottom:8px;line-height:1.5;}
+.source-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.source-card a{color:#185FA5;text-decoration:none;font-size:12px;line-height:1.5;}
+@media(min-width:600px){
+.impact-row{flex-direction:row;}
+.impact-label{width:90px;min-width:90px;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px 4px;word-break:keep-all;}
+}
+</style>
+<div class="wrap">
+  <div class="summary-card">
+    <div class="summary-label">🔥 핵심 한줄 요약</div>
+    <div class="summary-body">2027년 AI 금융거래 실증 예고 → 거래 실행형 AI의 책임·기록·보안 통제 기준 구체화</div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">📌 무슨 일이 일어나고 있나</div>
+    <div class="event-card">
+      <div class="event-text">금융위원회는 2026년 12월 중 금융권 AX 추진단을 출범시키고 제도개선·AI 행위규범 및 표준·AI 리스크 관리·AI 보안체계 개편·기획형 샌드박스 등 5개 분과를 운영할 계획이다.</div>
+    </div>
+    <div class="event-card">
+      <div class="event-text">금융위는 2027년 1월부터 AI 에이전트를 활용한 본인 계좌 간 이체 등 저위험 금융거래 실증에 착수하고, 하반기에는 저위험 금융상품 추천·가입으로 범위를 확대할 계획이다. 권한 위임 범위와 행위·결과 기록, 판단 오류의 단계별 책임 기준을 담은 가이드라인은 2027년 상반기 마련할 예정이다.</div>
+    </div>
+    <div class="event-card" style="margin-bottom:16px;">
+      <div class="event-text">해외 EY 조사에서는 20여개국 기업·정부 고위 관계자 1,754명 중 53%가 AI 에이전트 관련 데이터 노출·개인정보 침해·잘못된 조치 등 중대 사고를 경험했다고 응답했다. 약 20%의 기관은 AI 에이전트가 금융거래를 시작하도록 허용하고 있다고 답했다.</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">💥 핵심 인사이트</div>
+    <div class="insight-opportunity">
+      <div class="insight-title"><b>기회 요인</b></div>
+      <div class="insight-content">가이드라인과 샌드박스에서 권한 위임·거래 승인·로그 기준이 구체화되면 캐피탈사도 향후 상품 추천과 업무 자동화 등 거래 인접 AI 적용 범위를 판단하기 쉬워질 수 있다.</div>
+    </div>
+    <div class="insight-risk">
+      <div class="insight-title"><b>위협/리스크 요인</b></div>
+      <div class="insight-content">AI가 추천을 넘어 거래 실행에 관여할 경우 오안내·오거래·개인정보 노출에 대한 책임과 증적 관리가 핵심 리스크가 될 수 있다. 특히 최종 승인만으로 사업자 책임이 면제되는 것은 아니라는 당국 입장에 유의할 필요가 있다.</div>
+    </div>
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-dot short"></div>
+        <div class="tl-label short">단기</div>
+        <div class="tl-content short">2027년 1분기 샌드박스 공모·저위험 거래 실증 예정</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot mid"></div>
+        <div class="tl-label mid">중기</div>
+        <div class="tl-content mid">2027년 상반기 가이드라인 마련 및 하반기 상품 추천·가입 실증 확대 계획</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot long"></div>
+        <div class="tl-label long">장기</div>
+        <div class="tl-content long">해당 없음</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">🏢 경쟁사 동향</div>
+    <div class="competitor-card">
+      <div class="competitor-content">금일 수집 기사 검토 결과, 현재 부서와 키워드에 실질적으로 관련된 경쟁사 동향은 별도로 확인되지 않았습니다.</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">🎯 영향도 분석</div>
+    <div class="impact-row">
+      <div class="impact-label short"><b>단기 기회/리스크</b></div>
+      <div class="impact-content">2027년 1분기 샌드박스 공모 조건과 1월 실증 결과를 확인하고, 내부적으로는 AI별 업무 권한·인간 승인 단계·거래 중단 기능·입출력 및 의사결정 로그 보존 여부를 점검할 필요가 있다.</div>
+    </div>
+    <div class="impact-row">
+      <div class="impact-label mid"><b>중기 고려사항</b></div>
+      <div class="impact-content">2027년 상반기 금융위 가이드라인의 책임 배분·기록·소비자 고지 기준과 전자금융거래법 개정 여부를 비교하고, 하반기 상품 추천·가입 실증의 허용 업무 범위를 확인할 필요가 있다.</div>
+    </div>
+    <div class="impact-row" style="margin-bottom:16px;">
+      <div class="impact-label ai"><b>AI 분석 제안</b></div>
+      <div class="impact-content">AI 활용 업무를 정보제공·추천·승인보조·거래실행 단계로 분류해 오류율, 인간 개입률, 즉시중단 가능 여부, 개인정보 접근 범위를 비교하고 신규 가이드라인 기준과의 차이를 정기적으로 측정하는 방법을 검토할 수 있다.</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">🔗 출처 기사</div>
+    <div class="source-note">아래 출처 기사는 제목이 아닌 본문 내용을 기준으로 검토했으며,
+현재 부서와 키워드에 실질적으로 관련된 내용만 선별·반영했습니다.</div>
+    <div class="source-card"><a href="https://www.dailian.co.kr/news/view/1723208/?sc=Naver" target="_blank">→ AI에 금융거래 맡긴다는데…사고 나면 책임은 누가?</a></div>
+    <div class="source-card"><a href="https://www.yna.co.kr/view/AKR20261204049600009?input=1195m" target="_blank">→ 통제 벗어나는 AI…"도입 기업·기관 53%, 중대 사고 경험"</a></div>
+  </div>
+</div>
