@@ -1,0 +1,133 @@
+<style>
+body{background:#F5F4F0;font-family:-apple-system,'Malgun Gothic',sans-serif;}
+.wrap{max-width:100%;margin:0;padding:0;}
+.section{margin-bottom:16px;}
+.section-title{font-size:13px;font-weight:600;color:#2C2C2A;margin-bottom:8px;}
+.summary-card{background:#FCEBEB;border-left:4px solid #A32D2D;border-radius:0;padding:14px 16px;margin-bottom:16px;}
+.summary-label{font-size:11px;font-weight:600;color:#A32D2D;margin-bottom:6px;}
+.summary-body{font-size:15px;line-height:1.6;color:#501313;}
+.event-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;border-left:3px solid #888780;margin-bottom:8px;}
+.event-text{font-size:13px;line-height:1.6;color:#2C2C2A;}
+.event-text b{color:#A32D2D;}
+.insight-opportunity{background:#E1F5EE;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.insight-risk{background:#FCEBEB;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.insight-title{font-size:11px;font-weight:600;margin-bottom:4px;}
+.insight-opportunity .insight-title{color:#0F6E56;}
+.insight-risk .insight-title{color:#A32D2D;}
+.insight-content{font-size:13px;line-height:1.6;color:#2C2C2A;}
+.insight-risk b{color:#A32D2D;}
+.timeline{position:relative;padding-left:20px;margin-bottom:16px;}
+.timeline::before{content:'';position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:#D3D1C7;}
+.tl-item{position:relative;margin-bottom:12px;}
+.tl-item:last-child{margin-bottom:0;}
+.tl-dot{position:absolute;left:-20px;top:6px;width:14px;height:14px;border-radius:50%;}
+.tl-dot.short{background:#A32D2D;}
+.tl-dot.mid{background:#BA7517;}
+.tl-dot.long{background:#185FA5;}
+.tl-label{font-size:11px;font-weight:600;margin-bottom:3px;}
+.tl-label.short{color:#A32D2D;}
+.tl-label.mid{color:#BA7517;}
+.tl-label.long{color:#185FA5;}
+.tl-content{font-size:12px !important;line-height:1.5;border-radius:8px !important;padding:8px 10px !important;}
+.tl-content.short{background:#FCEBEB !important;color:#501313 !important;}
+.tl-content.mid{background:#FAEEDA !important;color:#633806 !important;}
+.tl-content.long{background:#E6F1FB !important;color:#0C447C !important;}
+.competitor-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;margin-bottom:16px;}
+.competitor-content{font-size:13px;color:#444441;line-height:1.6;}
+.competitor-content b{color:#A32D2D;}
+.impact-row{border-radius:10px;overflow:hidden;margin-bottom:8px;display:flex;flex-direction:column;}
+.impact-label{width:100%;box-sizing:border-box;padding:8px 12px;text-align:left;font-size:11px;font-weight:600;}
+.impact-content{padding:10px 12px;font-size:13px;line-height:1.6;color:#2C2C2A;background:#F1EFE8;flex:1;}
+.impact-content b{color:#A32D2D;}
+.impact-label.short{background:#FAEEDA;color:#854F0B;}
+.impact-label.mid{background:#E6F1FB;color:#0C447C;}
+.impact-label.ai{background:#EEEDFE;color:#3C3489;}
+.source-note{font-size:11px;color:#888780;margin-bottom:8px;line-height:1.5;}
+.source-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.source-card a{color:#185FA5;text-decoration:none;font-size:12px;line-height:1.5;}
+@media(min-width:600px){
+.impact-row{flex-direction:row;}
+.impact-label{width:90px;min-width:90px;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px 4px;word-break:keep-all;}
+}
+</style>
+<div class="wrap">
+  <div class="summary-card">
+    <div class="summary-label">🔥 핵심 한줄 요약</div>
+    <div class="summary-body">금융결제원·금융사 등 17개 기관, AI 에이전트 결제 공동실증 착수 → 인증·위임·보안 표준 검증</div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">📌 무슨 일이 일어나고 있나</div>
+    <div class="event-card">
+      <div class="event-text">금융결제원과 은행 8곳·카드사 6곳·핀테크 2곳 등 17개 기관이 AI 에이전트 결제 공동실증에 착수했다. AI의 신원·이용자 위임 범위 확인, 결제 처리, 이상거래 탐지와 분쟁 대응 등을 검증한다.</div>
+    </div>
+    <div class="event-card">
+      <div class="event-text">금융위원회는 금융권 AX의 첫 실증 과제로 AI 에이전트 결제를 제시했다. 금융결제원은 2027년 상반기 공동 프로토콜의 금융규제 샌드박스 신청을 계획하고 있으며, 고객 대상 정식 서비스 출시 시점은 공개되지 않았다.</div>
+    </div>
+    <div class="event-card" style="margin-bottom:16px;">
+      <div class="event-text">카카오페이는 2026년 8월 마이데이터 기반 'AI코치' 베타 서비스를 출시했으며, 소비 분석 중심 기능을 보험·대출·투자 등 자산관리 전반으로 확대할 계획이다. AWS는 자체 데이터센터에서 생성형 AI를 운영할 수 있는 'AWS AI 팩토리'를 발표해 금융 등 데이터 규제 산업을 대상으로 한 AI 인프라 선택지를 제시했다.</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">💥 핵심 인사이트</div>
+    <div class="insight-opportunity">
+      <div class="insight-title"><b>기회 요인</b></div>
+      <div class="insight-content">공동 표준과 규제 특례가 실제 서비스 단계로 이어질 경우 캐피탈사도 대출상품 탐색·비교·신청 등 고객 접점에 AI 에이전트를 연계할 기술적 기반이 확대될 수 있다. 데이터센터 내부 추론 방식은 민감정보의 외부 처리가 제약되는 금융업무의 생성형 AI 적용 대안이 될 수 있다.</div>
+    </div>
+    <div class="insight-risk">
+      <div class="insight-title"><b>위협/리스크 요인</b></div>
+      <div class="insight-content">AI가 금융거래를 대리하는 범위가 확대되면 위임권한 확인, 인증·접근통제, 이상거래 탐지, 거래로그 보존과 분쟁 시 책임소재가 핵심 통제 요건이 될 가능성이 있다. 현재는 공동실증 단계여서 정식 서비스와 규제 요건은 확정되지 않았다.</div>
+    </div>
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-dot short"></div>
+        <div class="tl-label short">단기</div>
+        <div class="tl-content short">공동실증 및 기술·보안 규격 검증</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot mid"></div>
+        <div class="tl-label mid">중기</div>
+        <div class="tl-content mid">2027년 상반기 규제 샌드박스 신청 계획 이후 제도화·서비스 전환 여부 확인</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot long"></div>
+        <div class="tl-label long">장기</div>
+        <div class="tl-content long">해당 없음</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">🏢 경쟁사 동향</div>
+    <div class="competitor-card">
+      <div class="competitor-content">금일 수집 기사 검토 결과, 현재 부서와 키워드에 실질적으로 관련된 경쟁사 동향은 별도로 확인되지 않았습니다.</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">🎯 영향도 분석</div>
+    <div class="impact-row">
+      <div class="impact-label short"><b>단기 기회/리스크</b></div>
+      <div class="impact-content">공동실증에서 확정되는 위임장·신원확인·API 규격과 이상거래 탐지 기준을 관찰하고, 내부적으로 AI 서비스의 개인정보 접근권한, API 인증 실패·비정상 호출 건수, 로그 추적 가능 범위를 점검할 필요가 있다.</div>
+    </div>
+    <div class="impact-row">
+      <div class="impact-label mid"><b>중기 고려사항</b></div>
+      <div class="impact-content">2027년 상반기로 계획된 공동 프로토콜 규제 샌드박스 신청과 이후 적용 업무·참여기관 확대 여부를 확인하고, 현재 금융사 인증·결제 체계 및 해외 AI 에이전트 규격과의 호환 범위를 비교할 필요가 있다.</div>
+    </div>
+    <div class="impact-row" style="margin-bottom:16px;">
+      <div class="impact-label ai"><b>AI 분석 제안</b></div>
+      <div class="impact-content">① AI·API별 고객정보 접근권한과 비정상 대량조회 탐지 현황을 업무별로 비교 ② 에이전트 도입 후보 업무별 자동화 효과와 인증·권한통제·로그보존 등 추가 통제비용을 함께 산출</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">🔗 출처 기사</div>
+    <div class="source-note">아래 출처 기사는 제목이 아닌 본문 내용을 기준으로 검토했으며,
+현재 부서와 키워드에 실질적으로 관련된 내용만 선별·반영했습니다.</div>
+    <div class="source-card"><a href="https://www.edaily.co.kr/News/Read?newsId=04073766645674584&amp;mediaCodeNo=257&amp;utm_source=naver&amp;utm_medium=referral&amp;utm_campaign=news_syndication&amp;utm_content=original_article" target="_blank">→ iM뱅크, 금융권 17곳과 AI 에이전트 결제 공동실증</a></div>
+    <div class="source-card"><a href="https://zdnet.co.kr/view/?no=20261203083136" target="_blank">→ ‘K-에이전트 결제’ 만든다…금융망 연동 공동 실증 착수</a></div>
+    <div class="source-card"><a href="https://www.newsis.com/view/NISX20261202_0003892930" target="_blank">→ 카카오페이, AI 에이전트 결제 공동실증…금융권 표준 마련 참여</a></div>
+    <div class="source-card"><a href="https://zdnet.co.kr/view/?no=20261203014241" target="_blank">→ '클로드' 쓰려 클라우드 갈 필요 없다…AWS, 기업 내부로 AI 영토 확장</a></div>
+  </div>
+</div>
