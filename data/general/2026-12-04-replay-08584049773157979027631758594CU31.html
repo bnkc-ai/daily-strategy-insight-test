@@ -1,0 +1,121 @@
+<style>
+body{background:#F5F4F0;font-family:-apple-system,'Malgun Gothic',sans-serif;}
+.wrap{max-width:100%;margin:0;padding:0;}
+.section-title{font-size:13px;font-weight:600;color:#2C2C2A;margin:0 0 8px;}
+.summary-card{background:#FCEBEB;border-left:4px solid #A32D2D;border-radius:0;padding:14px 16px;margin-bottom:16px;}
+.summary-label{font-size:11px;font-weight:600;color:#A32D2D;margin-bottom:6px;}
+.summary-body{font-size:15px;line-height:1.6;color:#501313;}
+.event-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;border-left:3px solid #888780;margin-bottom:8px;}
+.event-text{font-size:13px;line-height:1.6;color:#2C2C2A;}
+.event-text b{color:#A32D2D;}
+.insight-opportunity{background:#E1F5EE;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.insight-risk{background:#FCEBEB;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.insight-title{font-size:11px;font-weight:600;margin-bottom:4px;}
+.insight-opportunity .insight-title{color:#0F6E56;}
+.insight-risk .insight-title{color:#A32D2D;}
+.insight-content{font-size:13px;line-height:1.6;color:#2C2C2A;}
+.insight-risk b{color:#A32D2D;}
+.timeline{position:relative;padding-left:20px;margin-bottom:16px;}
+.timeline::before{content:'';position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:#D3D1C7;}
+.tl-item{position:relative;margin-bottom:12px;}
+.tl-item:last-child{margin-bottom:0;}
+.tl-dot{position:absolute;left:-20px;top:6px;width:14px;height:14px;border-radius:50%;}
+.tl-dot.short{background:#A32D2D;}
+.tl-dot.mid{background:#BA7517;}
+.tl-dot.long{background:#185FA5;}
+.tl-label{font-size:11px;font-weight:600;margin-bottom:3px;}
+.tl-label.short{color:#A32D2D;}
+.tl-label.mid{color:#BA7517;}
+.tl-label.long{color:#185FA5;}
+.tl-content{font-size:12px !important;line-height:1.5;border-radius:8px !important;padding:8px 10px !important;}
+.tl-content.short{background:#FCEBEB !important;color:#501313 !important;}
+.tl-content.mid{background:#FAEEDA !important;color:#633806 !important;}
+.tl-content.long{background:#E6F1FB !important;color:#0C447C !important;}
+.competitor-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;margin-bottom:16px;}
+.competitor-content{font-size:13px;color:#444441;line-height:1.6;}
+.competitor-content b{color:#A32D2D;}
+.impact-row{border-radius:10px;overflow:hidden;margin-bottom:8px;display:flex;flex-direction:column;}
+.impact-label{width:100%;box-sizing:border-box;padding:8px 12px;text-align:left;font-size:11px;font-weight:600;}
+.impact-label.short{background:#FAEEDA;color:#854F0B;}
+.impact-label.mid{background:#E6F1FB;color:#0C447C;}
+.impact-label.ai{background:#EEEDFE;color:#3C3489;}
+.impact-content{background:#F1EFE8;flex:1;padding:10px 12px;font-size:13px;line-height:1.6;color:#2C2C2A;}
+.impact-row b{color:#A32D2D;}
+.source-note{font-size:11px;color:#888780;margin-bottom:8px;line-height:1.5;}
+.source-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.source-card a{color:#185FA5;text-decoration:none;font-size:12px;line-height:1.5;}
+@media(min-width:600px){
+.impact-row{flex-direction:row;}
+.impact-label{width:90px;min-width:90px;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px 4px;word-break:keep-all;}
+}
+</style>
+<div class="wrap">
+  <div class="summary-card">
+    <div class="summary-label">🔥 핵심 한줄 요약</div>
+    <div class="summary-body">AA+ 3년 여전채 4.107% 속 사잇돌대출 확대·대형 PF 참여 병행 → 조달비용·건전성 점검 중요</div>
+  </div>
+
+  <h3 class="section-title">📌 무슨 일이 일어나고 있나</h3>
+  <div class="event-card">
+    <div class="event-text">한국은행 기준금리는 2026년 7월 이후 3차례 인상돼 연 2.5%에서 3.25%로 0.75%포인트 상승했다. 2026년 11월 금통위원 전망 21건 중 2027년 5월 기준금리 3.5%가 8건, 3.75%가 7건으로 추가 인상 가능성이 제시됐다.</div>
+  </div>
+  <div class="event-card">
+    <div class="event-text">AA+등급 3년물 여전채 금리는 2026년 11월 25일 연 4.107%로 연초보다 0.770%포인트 높았다. 이런 조달 환경에서 현대캐피탈은 12월 2일 여전업권 최초로 사잇돌대출을 출시했으며 예상 금리는 연 6.9~14.3%, 한도는 최대 3000만원, 기간은 최장 5년이다. 금융위원회는 여전업권 본격 취급 시 연간 약 3500억원의 추가 공급을 기대하고 있다.</div>
+  </div>
+  <div class="event-card" style="margin-bottom:16px;">
+    <div class="event-text">기업·PF 부문에서는 신한캐피탈이 서울 옛 밀레니엄 힐튼호텔 부지의 3조7000억원 PF에 300억원을 대출했다. 한편 소상공인 조사에서는 2027년 경기가 악화할 것이란 응답이 53.4%, 폐업 고려 응답이 18.9%였고 폐업 고려자의 21.5%가 대출 원리금 상환 부담·자금조달 한계를 이유로 꼽았다.</div>
+  </div>
+
+  <h3 class="section-title">💥 핵심 인사이트</h3>
+  <div class="insight-opportunity">
+    <div class="insight-title"><b>기회 요인</b></div>
+    <div class="insight-content">서울보증보험 보증을 활용한 중신용자 사잇돌대출이 여전업권으로 확대되면 보증부 개인여신의 신규 시장이 형성될 수 있다. 대형 본PF에서도 캐피탈사의 공동 대출 참여 사례가 확인돼 선별적 기업금융 기회가 존재한다.</div>
+  </div>
+  <div class="insight-risk">
+    <div class="insight-title"><b>위협/리스크 요인</b></div>
+    <div class="insight-content">기준금리 추가 인상과 여전채 금리 상승이 이어질 경우 신규 조달비용이 상승해 중금리대출의 수익성이 낮아질 수 있다. 소상공인의 원리금 부담이 실제 연체 증가로 연결되는지도 별도로 확인할 필요가 있다.</div>
+  </div>
+  <div class="timeline">
+    <div class="tl-item">
+      <div class="tl-dot short"></div>
+      <div class="tl-label short">단기</div>
+      <div class="tl-content short">여전채·신규 대출금리 변동</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot mid"></div>
+      <div class="tl-label mid">중기</div>
+      <div class="tl-content mid">2027년 기준금리 경로와 사잇돌 공급 확대, 취약차주 건전성 추이</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot long"></div>
+      <div class="tl-label long">장기</div>
+      <div class="tl-content long">해당 없음</div>
+    </div>
+  </div>
+
+  <h3 class="section-title">🏢 경쟁사 동향</h3>
+  <div class="competitor-card">
+    <div class="competitor-content">현대캐피탈은 2026년 12월 2일 여전업권 최초로 서울보증보험 보증 사잇돌대출을 출시해 연 6.9~14.3%, 최대 3000만원·최장 5년 조건을 제시했습니다.<br>신한캐피탈은 총 3조7000억원 규모의 옛 밀레니엄 힐튼호텔 부지 개발 PF에 300억원의 대출로 참여했습니다.</div>
+  </div>
+
+  <h3 class="section-title">🎯 영향도 분석</h3>
+  <div class="impact-row">
+    <div class="impact-label short"><b>단기 기회/리스크</b></div>
+    <div class="impact-content">내부적으로 신규 여전채 발행금리·평균 조달원가와 상품별 신규취급 수익률 간 스프레드를 점검하고, 중신용 개인여신은 승인율·신용등급별 연체율·보증비용을 함께 관찰할 필요가 있다.</div>
+  </div>
+  <div class="impact-row">
+    <div class="impact-label mid"><b>중기 고려사항</b></div>
+    <div class="impact-content">2027년 한국은행 기준금리 결정과 AA급 여전채 금리 추이를 비교하고, 금융위가 예상한 여전업권 사잇돌 연간 약 3500억원 추가 공급이 실제 취급액으로 이어지는지 확인할 필요가 있다.</div>
+  </div>
+  <div class="impact-row" style="margin-bottom:16px;">
+    <div class="impact-label ai"><b>AI 분석 제안</b></div>
+    <div class="impact-content">① 여전채 만기별 발행금리와 상품별 취급금리·예상손실률을 결합해 금리 시나리오별 손익 스프레드를 비교 ② 개인·소상공인 차주의 연체 전이율을 신용구간·지역·업종별로 모니터링해 건전성 변화 여부를 확인</div>
+  </div>
+
+  <h3 class="section-title">🔗 출처 기사</h3>
+  <div class="source-note">아래 출처 기사는 제목이 아닌 본문 내용을 기준으로 검토했으며,<br>현재 부서와 키워드에 실질적으로 관련된 내용만 선별·반영했습니다.</div>
+  <div class="source-card"><a href="https://www.donga.com/news/Opinion/article/all/20261203/135140685/2" target="_blank">→ [광화문에서/지민구]끝나지 않은 기준금리 인상… 年8%대 시대까지 대비해야</a></div>
+  <div class="source-card"><a href="https://www.kukinews.com/article/view/kuk202612030253" target="_blank">→ 카드·캐피탈 사잇돌 출시…공급 확대 변수는 조달비용</a></div>
+  <div class="source-card"><a href="https://www.mediaus.co.kr/news/articleView.html?idxno=319347" target="_blank">→ 신한은행, 밀레니엄 힐튼 부지 개발 3조7천억원 자금조달</a></div>
+  <div class="source-card"><a href="https://www.mk.co.kr/article/12225421" target="_blank">→ “내년 경기 올해보다 나빠질 것”…소상공인 5곳 중 1곳 폐업 고민</a></div>
+</div>
