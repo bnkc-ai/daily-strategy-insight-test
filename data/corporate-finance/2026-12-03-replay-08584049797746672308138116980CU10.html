@@ -1,0 +1,130 @@
+<style>
+body{background:#F5F4F0;font-family:-apple-system,'Malgun Gothic',sans-serif;}
+.wrap{max-width:100%;margin:0;padding:0;}
+.section{margin-bottom:16px;}
+.section-title{font-size:13px;font-weight:600;color:#2C2C2A;margin-bottom:8px;}
+.summary-card{background:#FCEBEB;border-left:4px solid #A32D2D;border-radius:0;padding:14px 16px;margin-bottom:16px;}
+.summary-label{font-size:11px;font-weight:600;color:#A32D2D;margin-bottom:6px;}
+.summary-body{font-size:15px;line-height:1.6;color:#501313;}
+.event-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;border-left:3px solid #888780;margin-bottom:8px;}
+.event-text{font-size:13px;line-height:1.6;color:#2C2C2A;}
+.event-text b{color:#A32D2D;}
+.insight-opportunity{background:#E1F5EE;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.insight-risk{background:#FCEBEB;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.insight-title{font-size:11px;font-weight:600;margin-bottom:4px;}
+.insight-opportunity .insight-title{color:#0F6E56;}
+.insight-risk .insight-title{color:#A32D2D;}
+.insight-content{font-size:13px;line-height:1.6;color:#2C2C2A;}
+.insight-risk b{color:#A32D2D;}
+.timeline{position:relative;padding-left:20px;margin-bottom:16px;}
+.timeline::before{content:'';position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:#D3D1C7;}
+.tl-item{position:relative;margin-bottom:12px;}
+.tl-item:last-child{margin-bottom:0;}
+.tl-dot{position:absolute;left:-20px;top:6px;width:14px;height:14px;border-radius:50%;}
+.tl-dot.short{background:#A32D2D;}
+.tl-dot.mid{background:#BA7517;}
+.tl-dot.long{background:#185FA5;}
+.tl-label{font-size:11px;font-weight:600;margin-bottom:3px;}
+.tl-label.short{color:#A32D2D;}
+.tl-label.mid{color:#BA7517;}
+.tl-label.long{color:#185FA5;}
+.tl-content{font-size:12px !important;line-height:1.5;border-radius:8px !important;padding:8px 10px !important;}
+.tl-content.short{background:#FCEBEB !important;color:#501313 !important;}
+.tl-content.mid{background:#FAEEDA !important;color:#633806 !important;}
+.tl-content.long{background:#E6F1FB !important;color:#0C447C !important;}
+.competitor-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;margin-bottom:16px;}
+.competitor-content{font-size:13px;color:#444441;line-height:1.6;}
+.competitor-content b{color:#A32D2D;}
+.impact-row{border-radius:10px;overflow:hidden;margin-bottom:8px;display:flex;flex-direction:column;}
+.impact-label{width:100%;padding:8px 12px;text-align:left;font-size:11px;font-weight:600;box-sizing:border-box;}
+.impact-label.short{background:#FAEEDA;color:#854F0B;}
+.impact-label.mid{background:#E6F1FB;color:#0C447C;}
+.impact-label.ai{background:#EEEDFE;color:#3C3489;}
+.impact-content{padding:10px 12px;font-size:13px;line-height:1.6;color:#2C2C2A;background:#F1EFE8;flex:1;}
+.impact-content b{color:#A32D2D;}
+.source-note{font-size:11px;color:#888780;margin-bottom:8px;line-height:1.5;}
+.source-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.source-card a{color:#185FA5;text-decoration:none;font-size:12px;line-height:1.5;}
+@media(min-width:600px){
+.impact-row{flex-direction:row;}
+.impact-label{width:90px;min-width:90px;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px 4px;word-break:keep-all;}
+}
+</style>
+<div class="wrap">
+  <div class="summary-card">
+    <div class="summary-label">🔥 핵심 한줄 요약</div>
+    <div class="summary-body">2027년 정책보증·중소기업 대출 확대와 PF 자기자본 규제 강화 → 기업금융 선별 기준 변화</div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">📌 무슨 일이 일어나고 있나</div>
+    <div class="event-card"><div class="event-text">중기부와 은행·정책기관은 2027년까지 중소기업·소상공인 5만2000개사를 발굴해 특별출연금 1380억원 기반 보증부대출과 신용·담보대출 등 총 6조4000억원의 후속대출을 연계하기로 협약했다.</div></div>
+    <div class="event-card"><div class="event-text">2027년 중기부 예산은 18조2869억원으로 2026년 본예산보다 10.67% 증가했다. 기술보증기금 출연금은 600억원에서 2500억원, 소상공인 융자 공급은 3조3620억원에서 4조5500억원으로 확대됐다.</div></div>
+    <div class="event-card"><div class="event-text">신용보증기금은 2027년 보증 총량을 80조원 이상으로 확대할 계획이며, 5극3특 지역 성장엔진 특별보증은 최대 보증비율 95%, 보증료율 최대 0.7%p 차감을 적용할 계획이다. 정확한 보증 총량은 금융위원회 협의를 거쳐 확정할 예정이다.</div></div>
+    <div class="event-card"><div class="event-text">PF에서는 중소금융업권 대출 취급에 적용되는 자기자본비율 기준이 비주거 사업장은 2027년부터 단계적으로 강화될 예정이다. 한편 2026년 6월 말 중소형 증권사의 장기 미회수 PF 비중은 47%로 대형사 18%보다 높았다.</div></div>
+    <div class="event-card" style="margin-bottom:16px;"><div class="event-text">경남 건설업은 2026년 1~11월 폐업 신고가 363건으로 전년 동기보다 75.4% 증가했고, 경남 건설수주액은 2분기 전년 동기 대비 74.9%, 3분기 23.7% 감소해 지역 기업여신의 업종별 건전성 점검 필요성을 높이는 지표로 나타났다.</div></div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">💥 핵심 인사이트</div>
+    <div class="insight-opportunity">
+      <div class="insight-title"><b>기회 요인</b></div>
+      <div class="insight-content">정책보증과 지역 중소·중견기업 지원이 계획대로 확대될 경우 보증 연계 기업의 자금 접근성이 개선될 수 있다. 특히 5극3특 성장엔진 산업과 설비투자 기업에서는 정책금융과 민간 기업금융을 결합할 여지가 커질 수 있다.</div>
+    </div>
+    <div class="insight-risk">
+      <div class="insight-title"><b>위협/리스크 요인</b></div>
+      <div class="insight-content">PF 자기자본 기준 강화와 장기 미회수 PF 부담이 동시에 이어질 경우 저자본·저사업성 PF의 신규 취급 및 차환 조건이 까다로워질 수 있다. 경남 건설업의 폐업·수주·공사대금 회수 지표 악화도 지역 건설 관련 기업여신의 별도 모니터링 요인이다.</div>
+    </div>
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-dot short"></div>
+        <div class="tl-label short">단기</div>
+        <div class="tl-content short">2027년 정책보증·융자 집행과 비주거 PF 자기자본 기준 강화 이후 실제 대출 취급 및 차환 조건 변화를 확인할 필요가 있다.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot mid"></div>
+        <div class="tl-label mid">중기</div>
+        <div class="tl-content mid">2027년 정책보증·융자 집행과 비주거 PF 자기자본 기준 강화 이후 실제 대출 취급 및 차환 조건 변화를 확인할 필요가 있다.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot long"></div>
+        <div class="tl-label long">장기</div>
+        <div class="tl-content long">해당 없음</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">🏢 경쟁사 동향</div>
+    <div class="competitor-card">
+      <div class="competitor-content">금일 수집 기사 검토 결과, 현재 부서와 키워드에 실질적으로 관련된 경쟁사 동향은 별도로 확인되지 않았습니다.</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">🎯 영향도 분석</div>
+    <div class="impact-row">
+      <div class="impact-label short"><b>단기 기회/리스크</b></div>
+      <div class="impact-content">내부적으로 정책보증 연계 기업의 승인율·평균 보증비율·금리 및 신규 취급액을 비보증 기업과 비교하고, 경남 건설업 여신은 연체율·요주의이하여신·차환율·담보가치 변화를 별도로 확인할 필요가 있다.</div>
+    </div>
+    <div class="impact-row">
+      <div class="impact-label mid"><b>중기 고려사항</b></div>
+      <div class="impact-content">2027년 신보 보증 총량의 최종 확정·집행 규모와 5극3특 보증부대출 실적을 확인하고, PF는 자기자본비율 단계적 상향 이후 신규취급 규모·차환금리·사업장 정리 속도를 비교할 필요가 있다.</div>
+    </div>
+    <div class="impact-row" style="margin-bottom:16px;">
+      <div class="impact-label ai"><b>AI 분석 제안</b></div>
+      <div class="impact-content">기업여신을 정책보증 여부·지역·업종별로 나눠 연체 전이율과 부실률을 비교하고, PF는 자기자본비율·분양률·공정률·차환금리·만기까지 잔여기간을 결합해 취약 사업장의 변화를 정기적으로 비교할 수 있다.</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">🔗 출처 기사</div>
+    <div class="source-note">아래 출처 기사는 제목이 아닌 본문 내용을 기준으로 검토했으며,<br>현재 부서와 키워드에 실질적으로 관련된 내용만 선별·반영했습니다.</div>
+    <div class="source-card"><a href="https://www.newsis.com/view/NISX20261202_0003892256" target="_blank">→ "대출받기 힘드셨죠"…중기·소상공인에 6.4조 푼다</a></div>
+    <div class="source-card"><a href="https://www.newsis.com/view/NISX20261203_0003893377" target="_blank">→ 중기부, 내년 예산 18.3조…"성장·양극화 해소 주력"</a></div>
+    <div class="source-card"><a href="https://www.newspim.com/news/view/20261203000685" target="_blank">→ 신보, 내년 보증 80조 이상·연대보증 예외도 면제..."부실률보다 중소기업 지원이 더 중요"</a></div>
+    <div class="source-card"><a href="https://www.dt.co.kr/article/12098580?ref=naver" target="_blank">→ PF 건전성 강화한다더니… 인력 검증 문턱 낮추며 ‘엇박자’</a></div>
+    <div class="source-card"><a href="https://www.bloter.net/news/articleView.html?idxno=680335" target="_blank">→ 중소형 증권사 PF 절반 '장기 미회수'…대형사의 2.6배 [현장+]</a></div>
+    <div class="source-card"><a href="https://www.idomin.com/news/articleView.html?idxno=2021235" target="_blank">→ 경남 건설업 덮친 일감 한파…폐업 신고 역대 최다 [해시태그 경제]</a></div>
+  </div>
+</div>
