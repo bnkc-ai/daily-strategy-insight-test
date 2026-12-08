@@ -1,0 +1,136 @@
+<style>
+body{background:#F5F4F0;font-family:-apple-system,'Malgun Gothic',sans-serif;}
+.wrap{max-width:100%;margin:0;padding:0;}
+.section{margin-bottom:16px;}
+.section-title{font-size:13px;font-weight:600;color:#2C2C2A;margin-bottom:8px;}
+.summary-card{background:#FCEBEB;border-left:4px solid #A32D2D;border-radius:0;padding:14px 16px;margin-bottom:16px;}
+.summary-label{font-size:11px;font-weight:600;color:#A32D2D;margin-bottom:6px;}
+.summary-body{font-size:15px;line-height:1.6;color:#501313;}
+.event-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;border-left:3px solid #888780;margin-bottom:8px;}
+.event-text{font-size:13px;line-height:1.6;color:#2C2C2A;}
+.event-text b{color:#A32D2D;}
+.insight-opportunity{background:#E1F5EE;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.insight-risk{background:#FCEBEB;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.insight-title{font-size:11px;font-weight:600;margin-bottom:4px;}
+.insight-opportunity .insight-title{color:#0F6E56;}
+.insight-risk .insight-title{color:#A32D2D;}
+.insight-content{font-size:13px;line-height:1.6;color:#2C2C2A;}
+.insight-risk b{color:#A32D2D;}
+.timeline{position:relative;padding-left:20px;margin-bottom:16px;}
+.timeline::before{content:'';position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:#D3D1C7;}
+.tl-item{position:relative;margin-bottom:12px;}
+.tl-item:last-child{margin-bottom:0;}
+.tl-dot{position:absolute;left:-20px;top:6px;width:14px;height:14px;border-radius:50%;}
+.tl-dot.short{background:#A32D2D;}
+.tl-dot.mid{background:#BA7517;}
+.tl-dot.long{background:#185FA5;}
+.tl-label{font-size:11px;font-weight:600;margin-bottom:3px;}
+.tl-label.short{color:#A32D2D;}
+.tl-label.mid{color:#BA7517;}
+.tl-label.long{color:#185FA5;}
+.tl-content{font-size:12px !important;line-height:1.5;border-radius:8px !important;padding:8px 10px !important;}
+.tl-content.short{background:#FCEBEB !important;color:#501313 !important;}
+.tl-content.mid{background:#FAEEDA !important;color:#633806 !important;}
+.tl-content.long{background:#E6F1FB !important;color:#0C447C !important;}
+.competitor-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;margin-bottom:16px;}
+.competitor-content{font-size:13px;color:#444441;line-height:1.6;}
+.competitor-content b{color:#A32D2D;}
+.impact-row{border-radius:10px;overflow:hidden;margin-bottom:8px;display:flex;flex-direction:column;}
+.impact-label{width:100%;box-sizing:border-box;padding:8px 12px;text-align:left;font-size:11px;font-weight:600;}
+.impact-label.short{background:#FAEEDA;color:#854F0B;}
+.impact-label.mid{background:#E6F1FB;color:#0C447C;}
+.impact-label.ai{background:#EEEDFE;color:#3C3489;}
+.impact-content{background:#F1EFE8;flex:1;padding:10px 12px;font-size:13px;line-height:1.6;color:#2C2C2A;}
+.impact-content b{color:#A32D2D;}
+.source-note{font-size:11px;color:#888780;margin-bottom:8px;line-height:1.5;}
+.source-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.source-card a{color:#185FA5;text-decoration:none;font-size:12px;line-height:1.5;}
+@media(min-width:600px){
+.impact-row{flex-direction:row;}
+.impact-label{width:90px;min-width:90px;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px 4px;word-break:keep-all;}
+}
+</style>
+<div class="wrap">
+  <div class="summary-card">
+    <div class="summary-label">🔥 핵심 한줄 요약</div>
+    <div class="summary-body">중소기업 조달 부담과 <b>PF 건전성</b> 부담 병존 → 보증·사업성 중심 여신환경 점검 필요</div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">📌 무슨 일이 일어나고 있나</div>
+    <div class="event-card">
+      <div class="event-text">중기 대출금리 <b>4.63%</b>로 상승</div>
+    </div>
+    <div class="event-card">
+      <div class="event-text">방산 협력사에 <b>8200억원</b> 금융 공급</div>
+    </div>
+    <div class="event-card" style="margin-bottom:16px;">
+      <div class="event-text">PF 업권 대손·충당부채 부담 지속</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">💥 핵심 인사이트</div>
+    <div class="insight-opportunity">
+      <div class="insight-title"><b>기회 요인</b></div>
+      <div class="insight-content">수출·정책보증 연계 금융 확대 흐름. 중소기업 운전자금·시설금융 참고 필요</div>
+    </div>
+    <div class="insight-risk">
+      <div class="insight-title"><b>위협/리스크 요인</b></div>
+      <div class="insight-content">중소기업 금리 부담과 <b>PF 대손비용</b> 지속. 업종·사업장별 상환여력 점검 필요</div>
+    </div>
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-dot short"></div>
+        <div class="tl-label short">단기</div>
+        <div class="tl-content short">단기~중기</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot mid"></div>
+        <div class="tl-label mid">중기</div>
+        <div class="tl-content mid">단기~중기</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot long"></div>
+        <div class="tl-label long">장기</div>
+        <div class="tl-content long">해당 없음</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">🏢 경쟁사 동향</div>
+    <div class="competitor-card">
+      <div class="competitor-content">하나은행은 OCBC 말레이시아와 기업·투자금융, 무역금융 등 아세안 기업금융 협력 확대. 하나·우리·국민은행은 무보와 방산 협력사 대상 <b>8200억원</b> 규모 상생금융 공급 추진.</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">🎯 영향도 분석</div>
+    <div class="impact-row">
+      <div class="impact-label short"><b>단기 기회/리스크</b></div>
+      <div class="impact-content">중기 금리 상승·심사 강화 흐름 주시. <b>PF</b> 신용보강·분양여건 점검 필요</div>
+    </div>
+    <div class="impact-row">
+      <div class="impact-label mid"><b>중기 고려사항</b></div>
+      <div class="impact-content">공공 매입확약과 보증금융 확대 추이 확인. 건설·중소기업별 자금흐름 지속 점검</div>
+    </div>
+    <div class="impact-row" style="margin-bottom:16px;">
+      <div class="impact-label ai"><b>AI 분석 제안</b></div>
+      <div class="impact-content">업종별 중기 금리·연체 추이 비교. <b>PF 사업성</b>·신용보강 구조별 지표 확인</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">🔗 출처 기사</div>
+    <div class="source-note">아래 출처 기사는 제목이 아닌 본문 내용을 기준으로 검토했으며,
+현재 부서와 키워드에 실질적으로 관련된 내용만 선별·반영했습니다.</div>
+    <div class="source-card"><a href="https://www.chosun.com/economy/stock-finance/2026/11/25/MUV53JLV4BCL7PTHK5RJTYP77Q/?utm_source=naver&amp;utm_medium=referral&amp;utm_campaign=naver-news" target="_blank">→ 대기업보다 더 오른 중소기업 대출금리…지방은행은 6%대</a></div>
+    <div class="source-card"><a href="https://www.hankyung.com/article/202611247173i" target="_blank">→ 무보·방산진, K-방산 중소기업 '돈맥경화' 뚫는다</a></div>
+    <div class="source-card"><a href="https://www.hankyung.com/article/202611258317i" target="_blank">→ PF 부실 속 코람코 선전…리츠·선별 수주로 수익성 개선</a></div>
+    <div class="source-card"><a href="http://www.sisafocus.co.kr/news/articleView.html?idxno=368008" target="_blank">→ [이슈] 집값 상승 기대 꺾이고 건설업 고용 부진까지…착공 확대 난제</a></div>
+    <div class="source-card"><a href="https://weekly.hankooki.com/news/articleView.html?idxno=7195523" target="_blank">→ 중흥건설 “수수료 없는 자금보충약정은 PF 관행…소급 제재 부당”</a></div>
+    <div class="source-card"><a href="https://www.hankyung.com/article/202611247173i" target="_blank">→ 무보·방산진, K-방산 중소기업 '돈맥경화' 뚫는다</a></div>
+    <div class="source-card"><a href="https://daily.hankooki.com/news/articleView.html?idxno=1428688" target="_blank">→ 하나은행, OCBC 말레이시아와 기업금융 업무협약</a></div>
+  </div>
+</div>
