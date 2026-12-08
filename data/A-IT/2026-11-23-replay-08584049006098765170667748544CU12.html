@@ -1,0 +1,134 @@
+<style>
+body{background:#F5F4F0;font-family:-apple-system,'Malgun Gothic',sans-serif;}
+.wrap{max-width:100%;margin:0;padding:0;}
+.section{margin-bottom:16px;}
+.section-title{font-size:13px;font-weight:600;color:#2C2C2A;margin-bottom:8px;}
+.summary-card{background:#FCEBEB;border-left:4px solid #A32D2D;border-radius:0;padding:14px 16px;margin-bottom:16px;}
+.summary-label{font-size:11px;font-weight:600;color:#A32D2D;margin-bottom:6px;}
+.summary-body{font-size:15px;line-height:1.6;color:#501313;}
+.event-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;border-left:3px solid #888780;margin-bottom:8px;}
+.event-text{font-size:13px;line-height:1.6;color:#2C2C2A;}
+.event-text b{color:#A32D2D;}
+.insight-opportunity{background:#E1F5EE;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.insight-risk{background:#FCEBEB;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.insight-title{font-size:11px;font-weight:600;margin-bottom:4px;}
+.insight-opportunity .insight-title{color:#0F6E56;}
+.insight-risk .insight-title{color:#A32D2D;}
+.insight-content{font-size:13px;line-height:1.6;color:#2C2C2A;}
+.insight-risk b{color:#A32D2D;}
+.timeline{position:relative;padding-left:20px;margin-bottom:16px;}
+.timeline::before{content:'';position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:#D3D1C7;}
+.tl-item{position:relative;margin-bottom:12px;}
+.tl-item:last-child{margin-bottom:0;}
+.tl-dot{position:absolute;left:-20px;top:6px;width:14px;height:14px;border-radius:50%;}
+.tl-dot.short{background:#A32D2D;}
+.tl-dot.mid{background:#BA7517;}
+.tl-dot.long{background:#185FA5;}
+.tl-label{font-size:11px;font-weight:600;margin-bottom:3px;}
+.tl-label.short{color:#A32D2D;}
+.tl-label.mid{color:#BA7517;}
+.tl-label.long{color:#185FA5;}
+.tl-content{font-size:12px !important;line-height:1.5;border-radius:8px !important;padding:8px 10px !important;}
+.tl-content.short{background:#FCEBEB !important;color:#501313 !important;}
+.tl-content.mid{background:#FAEEDA !important;color:#633806 !important;}
+.tl-content.long{background:#E6F1FB !important;color:#0C447C !important;}
+.competitor-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;margin-bottom:16px;}
+.competitor-content{font-size:13px;color:#444441;line-height:1.6;}
+.competitor-content b{color:#A32D2D;}
+.impact-row{border-radius:10px;overflow:hidden;margin-bottom:8px;display:flex;flex-direction:column;}
+.impact-label{width:100%;box-sizing:border-box;padding:8px 12px;text-align:left;font-size:11px;font-weight:600;}
+.impact-label.short{background:#FAEEDA;color:#854F0B;}
+.impact-label.mid{background:#E6F1FB;color:#0C447C;}
+.impact-label.ai{background:#EEEDFE;color:#3C3489;}
+.impact-content{background:#F1EFE8;flex:1;padding:10px 12px;font-size:13px;line-height:1.6;color:#2C2C2A;}
+.impact-content b{color:#A32D2D;}
+.source-note{font-size:11px;color:#888780;margin-bottom:8px;line-height:1.5;}
+.source-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.source-card a{color:#185FA5;text-decoration:none;font-size:12px;line-height:1.5;}
+@media(min-width:600px){
+.impact-row{flex-direction:row;}
+.impact-label{width:90px;min-width:90px;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px 4px;word-break:keep-all;}
+}
+</style>
+<div class="wrap">
+  <div class="summary-card">
+    <div class="summary-label">🔥 핵심 한줄 요약</div>
+    <div class="summary-body">금융권 AI 에이전트 확산과 정보유출 사고 병존 → 데이터·외부접점 보안 통제 중요성 확대</div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">📌 무슨 일이 일어나고 있나</div>
+    <div class="event-card">
+      <div class="event-text">카카오페이는 2,400만 명의 마이데이터를 기반으로 2026년 8월 출시한 금융 AI 에이전트 ‘AI코치’를 운영하고 있으며, 2026년 10월 기준 누적 방문자 45만 명을 넘어섰다고 밝혔다. 현재 지출 관리 중심이며 향후 계좌·보험·대출·투자 등으로 확대할 계획이다.</div>
+    </div>
+    <div class="event-card">
+      <div class="event-text">카카오페이는 데이터 전송요구 동의부터 이동·저장·분석 과정에 암호화·비식별화를 적용하고 전담 보안기술팀이 실시간 관제한다고 밝혔다. 해외 고성능 AI 모델 활용과 금융상품 추천에는 망분리·금융소비자보호 관련 규제를 고려해야 한다고 설명했다.</div>
+    </div>
+    <div class="event-card" style="margin-bottom:16px;">
+      <div class="event-text">삼성증권은 2026년 11월 21일 홈페이지 VOC 시스템의 외부 침입 흔적을 발견했으며, VOC 첨부파일에서 8,241명의 이름·계좌번호·주소·연락처·운전면허번호 등 개인정보가 유출됐다고 밝혔다. 방화벽 차단 후 금융감독원·한국인터넷진흥원에 신고하고 전사 보안체계를 재점검하고 있다.</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">💥 핵심 인사이트</div>
+    <div class="insight-opportunity">
+      <div class="insight-title"><b>기회 요인</b></div>
+      <div class="insight-content">카카오페이 사례에서 마이데이터와 AI 에이전트를 결합한 금융서비스가 실제 운영 단계에 진입했다. 금융위원회는 2026년 4월 생성형 AI 모델 단순 변경 관련 혁신금융서비스 변경 절차를 간소화했고, 기사에 따르면 11월 5일 망분리 규제 전면해제 TF 가동 계획도 발표했다.</div>
+    </div>
+    <div class="insight-risk">
+      <div class="insight-title"><b>위협/리스크 요인</b></div>
+      <div class="insight-content">삼성증권 사례처럼 핵심 거래시스템 외 고객 VOC 등 외부 접점에서도 계좌번호 등이 유출될 수 있다. AI 서비스 확대에서도 이용자 동의, 데이터 암호화·비식별화, 외부 AI 모델 활용 및 상품 추천 관련 규제가 주요 통제 쟁점으로 제시됐다.</div>
+    </div>
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-dot short"></div>
+        <div class="tl-label short">단기</div>
+        <div class="tl-content short">삼성증권은 2026년 11월 21일 침입 흔적을 확인해 차단·신고 조치를 시행했다.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot mid"></div>
+        <div class="tl-label mid">중기</div>
+        <div class="tl-content mid">카카오페이는 AI코치를 이미 운영 중이며 자산관리 범위 확대를 계획하고 있다. 금융위의 에이전틱 페이 논의 일정·참석자·발표자는 11월 23일 기준 확정되지 않았다고 금융위가 설명했다.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot long"></div>
+        <div class="tl-label long">장기</div>
+        <div class="tl-content long">해당 없음</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">🏢 경쟁사 동향</div>
+    <div class="competitor-card">
+      <div class="competitor-content">카카오페이는 2,400만 명의 마이데이터를 기반으로 ‘AI코치’를 운영하고 있으며, 데이터 이동·저장·분석 과정의 암호화·비식별화와 실시간 관제를 적용한다고 밝혔다. KB금융은 2026년 11월 23일 AI·데이터 기반 플랫폼 전환 방침을 발표하고 외부 접점 보안체계를 핵심시스템과 같은 기준으로 재점검하며 AI 기반 사이버 공격 대응체계와 전문인력 확보를 추진하겠다고 밝혔다.</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">🎯 영향도 분석</div>
+    <div class="impact-row">
+      <div class="impact-label short"><b>단기 기회/리스크</b></div>
+      <div class="impact-content">향후 3개월간 금융권 정보유출 사고의 침입경로·후속 당국 조치와 함께 고객 VOC·첨부파일·대외 연계 등 외부 접점의 보안통제 강화 추이를 지속 모니터링할 필요가 있다.</div>
+    </div>
+    <div class="impact-row">
+      <div class="impact-label mid"><b>중기 고려사항</b></div>
+      <div class="impact-content">향후 3개월~1년에는 금융권 망분리 제도 개편 및 생성형 AI·외부 모델 활용 조건, 마이데이터 기반 AI 에이전트의 동의·암호화·비식별화·관제 기준과 금융상품 추천 관련 규제 변화를 지속 확인할 필요가 있다.</div>
+    </div>
+    <div class="impact-row" style="margin-bottom:16px;">
+      <div class="impact-label ai"><b>AI 분석 제안</b></div>
+      <div class="impact-content">① 금융위 망분리 규제 개편 과정에서 확정되는 외부 AI·클라우드 이용 통제요건 ② 최근 금융권 유출 사고에서 확인되는 외부 접점·위탁업체·첨부파일 관련 공통 침해경로와 금융당국 후속 조치를 확인할 필요가 있다.</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">🔗 출처 기사</div>
+    <div class="source-note">아래 출처 기사는 제목이 아닌 본문 내용을 기준으로 검토했으며,
+현재 부서와 키워드에 실질적으로 관련된 내용만 선별·반영했습니다.</div>
+    <div class="source-card"><a href="https://www.yna.co.kr/view/AKR20261123060700008?input=1195m" target="_blank">→ 삼성증권도 해킹 피해…8천여명 개인정보 유출</a></div>
+    <div class="source-card"><a href="https://www.yna.co.kr/view/AKR20261123067451017?input=1195m" target="_blank">→ 카카오페이, 마이데이터 'AI코치' 고도화…"나만의 금융 비서로"(종합)</a></div>
+    <div class="source-card"><a href="https://www.asiatoday.co.kr/kn/view.php?key=20261123010008809" target="_blank">→ 카카오페이, AI 금융비서로 진화…해외 AI 활용·상품 추천엔 규제 장벽</a></div>
+    <div class="source-card"><a href="https://www.intn.co.kr/news/articleView.html?idxno=3000426" target="_blank">→ 에이전틱 페이 등 관련 금융권 논의에 대해 확정된 내용은 없습니다.</a></div>
+    <div class="source-card"><a href="https://www.nocutnews.co.kr/news/6610798?utm_source=naver&amp;utm_medium=article&amp;utm_campaign=20261123093948" target="_blank">→ 이재근 KB금융 회장 취임 "리딩 뱅크에서 리딩 플랫폼으로 전환"</a></div>
+  </div>
+</div>
