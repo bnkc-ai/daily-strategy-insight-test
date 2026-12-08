@@ -1,0 +1,132 @@
+<style>
+body{background:#F5F4F0;font-family:-apple-system,'Malgun Gothic',sans-serif;}
+.wrap{max-width:100%;margin:0;padding:0;}
+.section{margin-bottom:16px;}
+.section-title{font-size:13px;font-weight:600;color:#2C2C2A;margin-bottom:8px;}
+.summary-card{background:#FCEBEB;border-left:4px solid #A32D2D;border-radius:0;padding:14px 16px;margin-bottom:16px;}
+.summary-label{font-size:11px;font-weight:600;color:#A32D2D;margin-bottom:6px;}
+.summary-body{font-size:15px;line-height:1.6;color:#501313;}
+.event-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;border-left:3px solid #888780;margin-bottom:8px;}
+.event-text{font-size:13px;line-height:1.6;color:#2C2C2A;}
+.event-text b{color:#A32D2D;}
+.insight-opportunity{background:#E1F5EE;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.insight-risk{background:#FCEBEB;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.insight-title{font-size:11px;font-weight:600;margin-bottom:4px;}
+.insight-opportunity .insight-title{color:#0F6E56;}
+.insight-risk .insight-title{color:#A32D2D;}
+.insight-content{font-size:13px;line-height:1.6;color:#2C2C2A;}
+.insight-risk b{color:#A32D2D;}
+.timeline{position:relative;padding-left:20px;margin-bottom:16px;}
+.timeline::before{content:'';position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:#D3D1C7;}
+.tl-item{position:relative;margin-bottom:12px;}
+.tl-item:last-child{margin-bottom:0;}
+.tl-dot{position:absolute;left:-20px;top:6px;width:14px;height:14px;border-radius:50%;}
+.tl-dot.short{background:#A32D2D;}
+.tl-dot.mid{background:#BA7517;}
+.tl-dot.long{background:#185FA5;}
+.tl-label{font-size:11px;font-weight:600;margin-bottom:3px;}
+.tl-label.short{color:#A32D2D;}
+.tl-label.mid{color:#BA7517;}
+.tl-label.long{color:#185FA5;}
+.tl-content{font-size:12px !important;line-height:1.5;border-radius:8px !important;padding:8px 10px !important;}
+.tl-content.short{background:#FCEBEB !important;color:#501313 !important;}
+.tl-content.mid{background:#FAEEDA !important;color:#633806 !important;}
+.tl-content.long{background:#E6F1FB !important;color:#0C447C !important;}
+.competitor-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;margin-bottom:16px;}
+.competitor-content{font-size:13px;color:#444441;line-height:1.6;}
+.competitor-content b{color:#A32D2D;}
+.impact-row{border-radius:10px;overflow:hidden;margin-bottom:8px;display:flex;flex-direction:column;}
+.impact-label{width:100%;box-sizing:border-box;padding:8px 12px;text-align:left;font-size:11px;font-weight:600;}
+.impact-label.short{background:#FAEEDA;color:#854F0B;}
+.impact-label.mid{background:#E6F1FB;color:#0C447C;}
+.impact-label.ai{background:#EEEDFE;color:#3C3489;}
+.impact-content{background:#F1EFE8;flex:1;padding:10px 12px;font-size:13px;line-height:1.6;color:#2C2C2A;}
+.impact-content b{color:#A32D2D;}
+.source-note{font-size:11px;color:#888780;margin-bottom:8px;line-height:1.5;}
+.source-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.source-card a{color:#185FA5;text-decoration:none;font-size:12px;line-height:1.5;}
+@media(min-width:600px){
+.impact-row{flex-direction:row;}
+.impact-label{width:90px;min-width:90px;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px 4px;word-break:keep-all;}
+}
+</style>
+<div class="wrap">
+  <div class="summary-card">
+    <div class="summary-label">🔥 핵심 한줄 요약</div>
+    <div class="summary-body">장기렌터카 세율 상향안 심사 중·우리금융캐피탈은 2029년 11월까지 상용차 할부 지원</div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">📌 무슨 일이 일어나고 있나</div>
+    <div class="event-card">
+      <div class="event-text">장기렌터카에 일정 요건을 충족하면 자가용 수준 세율을 적용하는 지방세법 개정안이 2026년 12월 3일 국회 행정안전위원회 법안심사소위원회에 상정됐다. 기사상 시행 예정일은 2027년 7월 1일이며, 구체적인 장기대여 기간·기준은 법률에 명시되지 않았다는 것이 렌터카업계의 주장이다.</div>
+    </div>
+    <div class="event-card">
+      <div class="event-text">렌터카업계는 개정안 시행 시 배기량 2000cc급 승용차의 연간 자동차세가 지방교육세 포함 3만8000원에서 52만원으로, 일반 승용차 취득세율은 4%에서 7%로 높아진다고 밝혔다. 차량가격 3000만원·3년 계약 기준 이용자 부담이 약 255만원 증가한다는 수치는 업계 추산이다.</div>
+    </div>
+    <div class="event-card" style="margin-bottom:16px;">
+      <div class="event-text">우리은행은 경기도개인화물자동차운송사업협회와 2029년 11월까지 협력하기로 했으며, 우리금융캐피탈은 협회 회원 대상 상용차 할부금융 지원에 참여한다고 밝혔다. 별도로 탐즈는 차종·보증금·선납금·주행거리 등을 동일 조건으로 설정해 최대 17개 제휴 금융사의 신차 리스·장기렌트 견적을 비교하는 플랫폼 '차똑'을 2026년 12월 8일 출시했다.</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">💥 핵심 인사이트</div>
+    <div class="insight-opportunity">
+      <div class="insight-title"><b>기회 요인</b></div>
+      <div class="insight-content">탐즈의 최대 17개 금융사 비교 서비스 출시는 리스·장기렌트 시장에서 보증금·선납금·약정 주행거리·추가비용을 동일 조건으로 비교하는 유통채널 확대 사례다. 우리금융캐피탈의 협회 연계 상용차 할부 지원도 특정 고객군 대상 영업 움직임으로 확인된다.</div>
+    </div>
+    <div class="insight-risk">
+      <div class="insight-title"><b>위협/리스크 요인</b></div>
+      <div class="insight-content">장기렌터카 지방세법 개정안이 시행될 경우 대상 차량의 자동차세·취득세 부담이 높아질 수 있다. 다만 과세 대상의 구체적 기간·기준은 기사상 확정되지 않았고, 업계가 제시한 이용자 부담 증가는 자체 추산이다.</div>
+    </div>
+    <div class="section-title"><b>영향 시점</b></div>
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-dot short"></div>
+        <div class="tl-label short">단기</div>
+        <div class="tl-content short">지방세법 개정안은 2026년 12월 3일 법안심사소위에 상정됐다.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot mid"></div>
+        <div class="tl-label mid">중기</div>
+        <div class="tl-content mid">기사상 시행 예정일은 2027년 7월 1일이다.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot long"></div>
+        <div class="tl-label long">장기</div>
+        <div class="tl-content long">우리금융의 화물차주 협력은 2029년 11월까지로 발표됐다.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">🏢 경쟁사 동향</div>
+    <div class="competitor-card">
+      <div class="competitor-content">우리금융캐피탈은 경기도개인화물자동차운송사업협회 회원을 대상으로 상용차 할부금융을 지원하며, 우리은행·우리카드와 함께 2029년 11월까지 그룹 차원의 화물차주 금융지원에 참여한다고 밝혔다.</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">🎯 영향도 분석</div>
+    <div class="impact-row">
+      <div class="impact-label short"><b>단기 기회/리스크</b></div>
+      <div class="impact-content">향후 3개월간 장기렌터카 과세 개정안의 국회 심사 진행과 대상 요건 구체화 여부, 상용차 협회 연계 할부금융 및 다수 금융사 견적 비교채널의 상품 조건을 지속 확인할 필요가 있다.</div>
+    </div>
+    <div class="impact-row">
+      <div class="impact-label mid"><b>중기 고려사항</b></div>
+      <div class="impact-content">2027년 7월 1일 시행 여부와 최종 세율·대상 기준, 세 부담의 장기렌터카 대여료 반영 방식 및 리스와의 세제 차이를 지속 확인할 필요가 있다.</div>
+    </div>
+    <div class="impact-row" style="margin-bottom:16px;">
+      <div class="impact-label ai"><b>AI 분석 제안</b></div>
+      <div class="impact-content">① 지방세법 개정안의 최종 의결 여부와 대통령령상 장기렌터카 적용 기준 ② 우리금융캐피탈 상용차 할부 및 차똑 제휴 금융사의 실제 금리·기간·한도·수수료 등 공개 조건을 후속 확인할 필요가 있다.</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">🔗 출처 기사</div>
+    <div class="source-note">아래 출처 기사는 제목이 아닌 본문 내용을 기준으로 검토했으며,<br>현재 부서와 키워드에 실질적으로 관련된 내용만 선별·반영했습니다.</div>
+    <div class="source-card"><a href="https://www.sportsworldi.com/newsView/20261208519555" target="_blank">→ 차 살 돈 없는 서민에게 증세라니…장기렌터카 과세 논란</a></div>
+    <div class="source-card"><a href="http://www.weeklytoday.com/news/articleView.html?idxno=805026" target="_blank">→ [금융권 소식] 하나은행ㆍ우리은행(12.8)</a></div>
+    <div class="source-card"><a href="https://www.mt.co.kr/future/2026/12/08/2026120810315996270" target="_blank">→ '신차 리스·장기렌트' 원하는 조건으로 계약…탐즈, '차똑' 출시</a></div>
+  </div>
+</div>
