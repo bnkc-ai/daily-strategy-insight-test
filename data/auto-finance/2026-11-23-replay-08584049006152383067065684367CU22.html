@@ -1,0 +1,133 @@
+<style>
+body{background:#F5F4F0;font-family:-apple-system,'Malgun Gothic',sans-serif;}
+.wrap{max-width:100%;margin:0;padding:0;}
+.section{margin-bottom:16px;}
+.section-title{font-size:13px;font-weight:600;color:#2C2C2A;margin-bottom:8px;}
+.summary-card{background:#FCEBEB;border-left:4px solid #A32D2D;border-radius:0;padding:14px 16px;margin-bottom:16px;}
+.summary-label{font-size:11px;font-weight:600;color:#A32D2D;margin-bottom:6px;}
+.summary-body{font-size:15px;line-height:1.6;color:#501313;}
+.event-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;border-left:3px solid #888780;margin-bottom:8px;}
+.event-text{font-size:13px;line-height:1.6;color:#2C2C2A;}
+.event-text b{color:#A32D2D;}
+.insight-opportunity{background:#E1F5EE;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.insight-risk{background:#FCEBEB;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.insight-title{font-size:11px;font-weight:600;margin-bottom:4px;}
+.insight-opportunity .insight-title{color:#0F6E56;}
+.insight-risk .insight-title{color:#A32D2D;}
+.insight-content{font-size:13px;line-height:1.6;color:#2C2C2A;}
+.insight-risk b{color:#A32D2D;}
+.timeline{position:relative;padding-left:20px;margin-bottom:16px;}
+.timeline::before{content:'';position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:#D3D1C7;}
+.tl-item{position:relative;margin-bottom:12px;}
+.tl-item:last-child{margin-bottom:0;}
+.tl-dot{position:absolute;left:-20px;top:6px;width:14px;height:14px;border-radius:50%;}
+.tl-dot.short{background:#A32D2D;}
+.tl-dot.mid{background:#BA7517;}
+.tl-dot.long{background:#185FA5;}
+.tl-label{font-size:11px;font-weight:600;margin-bottom:3px;}
+.tl-label.short{color:#A32D2D;}
+.tl-label.mid{color:#BA7517;}
+.tl-label.long{color:#185FA5;}
+.tl-content{font-size:12px !important;line-height:1.5;border-radius:8px !important;padding:8px 10px !important;}
+.tl-content.short{background:#FCEBEB !important;color:#501313 !important;}
+.tl-content.mid{background:#FAEEDA !important;color:#633806 !important;}
+.tl-content.long{background:#E6F1FB !important;color:#0C447C !important;}
+.competitor-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;margin-bottom:16px;}
+.competitor-content{font-size:13px;color:#444441;line-height:1.6;}
+.competitor-content b{color:#A32D2D;}
+.impact-row{border-radius:10px;overflow:hidden;margin-bottom:8px;display:flex;flex-direction:column;}
+.impact-label{width:100%;box-sizing:border-box;padding:8px 12px;text-align:left;font-size:11px;font-weight:600;}
+.impact-label.short{background:#FAEEDA;color:#854F0B;}
+.impact-label.mid{background:#E6F1FB;color:#0C447C;}
+.impact-label.ai{background:#EEEDFE;color:#3C3489;}
+.impact-content{background:#F1EFE8;flex:1;padding:10px 12px;font-size:13px;line-height:1.6;color:#2C2C2A;}
+.impact-content b{color:#A32D2D;}
+.source-note{font-size:11px;color:#888780;margin-bottom:8px;line-height:1.5;}
+.source-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.source-card a{color:#185FA5;text-decoration:none;font-size:12px;line-height:1.5;}
+@media(min-width:600px){
+.impact-row{flex-direction:row;}
+.impact-label{width:90px;min-width:90px;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px 4px;word-break:keep-all;}
+}
+</style>
+<div class="wrap">
+  <div class="summary-card">
+    <div class="summary-label">🔥 핵심 한줄 요약</div>
+    <div class="summary-body">완성차 업계, 11월 출고 차량에 최장 60개월 무이자·72개월 연 1.99% 할부 확대</div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">📌 무슨 일이 일어나고 있나</div>
+    <div class="event-card">
+      <div class="event-text">현대차는 11월 출고 싼타페·팰리세이드에 선수금 20% 이상·한정 물량 조건으로 36~60개월 무이자 할부를 제공하며, 기존 연 5.6% 대비 팰리세이드 하이브리드의 이자 절감액은 최대 약 740만원으로 제시됐다. 일부 현금 지원은 중복 적용되지 않는다.</div>
+    </div>
+    <div class="event-card">
+      <div class="event-text">르노코리아는 2026년형 그랑 콜레오스 가솔린에 선수율 20% 조건의 72개월 연 1.99% 할부를 운영하고, 아르카나 1.6 GTe에는 금융상품 조건에 따라 36개월 무이자 또는 100만원 지원 선택 조건을 제시했다.</div>
+    </div>
+    <div class="event-card" style="margin-bottom:16px;">
+      <div class="event-text">현대차·기아는 중국산 전기차의 가격 경쟁에 대응해 잔존가치유예할부로 월 납입금과 초기 구매 부담을 낮추는 방식을 활용하고 있다. 국내 전기차 시장의 중국산 비중은 2021년 1.1%에서 2025년 33.9%로 상승했다.</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">💥 핵심 인사이트</div>
+    <div class="insight-opportunity">
+      <div class="insight-title"><b>기회 요인</b></div>
+      <div class="insight-content">완성차 업체들이 무이자·저금리 할부와 잔존가치유예할부를 판매 대응 수단으로 확대하면서 월 납입액·선수율·기간·잔존가치 구조가 오토금융 상품 비교의 주요 조건으로 부각됐다.</div>
+    </div>
+    <div class="insight-risk">
+      <div class="insight-title"><b>위협/리스크 요인</b></div>
+      <div class="insight-content">2026년 1~10월 자동차 내수 판매는 전년 동기 대비 1.4% 감소한 반면 수입차는 23.3% 증가했다. 중국산 EV 확대와 완성차사의 무이자·저금리 금융 프로모션이 동시에 진행돼 차종별 금융조건 변화 확인이 필요하다.</div>
+    </div>
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-dot short"></div>
+        <div class="tl-label short">단기</div>
+        <div class="tl-content short">현대차·기아 등의 주요 할인·할부 조건은 2026년 11월 출고분을 중심으로 적용됐으며 일부 프로모션은 한정 물량 소진 시 조기 종료된다.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot mid"></div>
+        <div class="tl-label mid">중기</div>
+        <div class="tl-content mid">국내 전기차 생산세액공제는 국회에서 논의 중으로 시행이 확정된 단계가 아니다.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot long"></div>
+        <div class="tl-label long">장기</div>
+        <div class="tl-content long">해당 없음</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">🏢 경쟁사 동향</div>
+    <div class="competitor-card">
+      <div class="competitor-content">롯데카드는 베트남 법인의 종합금융회사 전환 승인을 바탕으로 빈패스트와의 제휴를 활용해 택시·렌터카 등 영업용 차량 리스 진출을 추진하고, 이후 의료기기·건설장비로 리스 자산 확대를 계획하고 있다. 하나캐피탈은 연세대 의대 총동문회와 연계한 통합 금융 패키지에서 의료기기 리스와 렌터카 금융을 제공할 예정이라고 밝혔다.</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">🎯 영향도 분석</div>
+    <div class="impact-row">
+      <div class="impact-label short"><b>단기 기회/리스크</b></div>
+      <div class="impact-content">향후 3개월간 완성차사의 무이자·저금리 할부, 선수율·기간·현금할인 중복 여부와 잔존가치유예할부 조건 변화를 지속 확인할 필요가 있다. 특히 중국산 EV 판매 확대에 대응한 제조사 금융 프로모션 변화가 주요 관찰 대상이다.</div>
+    </div>
+    <div class="impact-row">
+      <div class="impact-label mid"><b>중기 고려사항</b></div>
+      <div class="impact-content">3개월~1년 관점에서는 중국산 전기차의 국내 등록·점유율 변화와 국내생산세액공제 논의 결과, 잔존가치유예할부를 포함한 완성차 금융상품의 지속 여부 및 적용 차종 확대 여부를 확인할 필요가 있다.</div>
+    </div>
+    <div class="impact-row" style="margin-bottom:16px;">
+      <div class="impact-label ai"><b>AI 분석 제안</b></div>
+      <div class="impact-content">① 제조사별 할부 기간·선수율·금리·현금지원 중복 제한 조건의 월별 변화 ② 전기차 잔존가치유예할부의 실제 대상 차종·유예 비율·만기 처리 조건을 후속 확인할 필요가 있다.</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">🔗 출처 기사</div>
+    <div class="source-note">아래 출처 기사는 제목이 아닌 본문 내용을 기준으로 검토했으며,<br>현재 부서와 키워드에 실질적으로 관련된 내용만 선별·반영했습니다.</div>
+    <div class="source-card"><a href="https://www.mk.co.kr/article/12215549" target="_blank">→ 車 내수시장 침체에…연말 '통큰할인'</a></div>
+    <div class="source-card"><a href="https://www.ezyeconomy.com/news/articleView.html?idxno=242103" target="_blank">→ 현대차·기아, 중국 전기차 공세에 맞불…국내 생산 정상화·신차로 반격</a></div>
+    <div class="source-card"><a href="https://www.hani.co.kr/arti/economy/car/1288519.html" target="_blank">→ 중국산 테슬라·BYD 밀려드는데 수출은 ‘뚝’…대중 자동차 적자 6조원</a></div>
+    <div class="source-card"><a href="http://www.press9.kr/news/articleView.html?idxno=86839" target="_blank">→ 롯데카드, 베트남 금융사업 새판…기업대출·리스 진출</a></div>
+    <div class="source-card"><a href="https://www.s-journal.co.kr/news/articleView.html?idxno=45513" target="_blank">→ 하나금융, 취약계층 어르신 1000명에 주거 안전용품·보행보조기 지원</a></div>
+  </div>
+</div>
