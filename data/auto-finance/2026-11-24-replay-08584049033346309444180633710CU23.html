@@ -1,0 +1,137 @@
+<style>
+body{background:#F5F4F0;font-family:-apple-system,'Malgun Gothic',sans-serif;}
+.wrap{max-width:100%;margin:0;padding:0;}
+.section-title{font-size:13px;font-weight:600;color:#2C2C2A;margin:0 0 8px;}
+.section{margin-bottom:16px;}
+.summary-card{background:#FCEBEB;border-left:4px solid #A32D2D;border-radius:0;padding:14px 16px;margin-bottom:16px;}
+.summary-label{font-size:11px;font-weight:600;color:#A32D2D;margin-bottom:6px;}
+.summary-body{font-size:15px;line-height:1.6;color:#501313;}
+.event-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;border-left:3px solid #888780;margin-bottom:8px;}
+.event-text{font-size:13px;line-height:1.6;color:#2C2C2A;}
+.event-text b{color:#A32D2D;}
+.insight-opportunity{background:#E1F5EE;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.insight-risk{background:#FCEBEB;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.insight-title{font-size:11px;font-weight:600;margin-bottom:4px;}
+.insight-opportunity .insight-title{color:#0F6E56;}
+.insight-risk .insight-title{color:#A32D2D;}
+.insight-content{font-size:13px;line-height:1.6;color:#2C2C2A;}
+.insight-risk b{color:#A32D2D;}
+.timeline{position:relative;padding-left:20px;margin-bottom:16px;}
+.timeline::before{content:'';position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:#D3D1C7;}
+.tl-item{position:relative;margin-bottom:12px;}
+.tl-item:last-child{margin-bottom:0;}
+.tl-dot{position:absolute;left:-20px;top:6px;width:14px;height:14px;border-radius:50%;}
+.tl-dot.short{background:#A32D2D;}
+.tl-dot.mid{background:#BA7517;}
+.tl-dot.long{background:#185FA5;}
+.tl-label{font-size:11px;font-weight:600;margin-bottom:3px;}
+.tl-label.short{color:#A32D2D;}
+.tl-label.mid{color:#BA7517;}
+.tl-label.long{color:#185FA5;}
+.tl-content{font-size:12px !important;line-height:1.5;border-radius:8px !important;padding:8px 10px !important;}
+.tl-content.short{background:#FCEBEB !important;color:#501313 !important;}
+.tl-content.mid{background:#FAEEDA !important;color:#633806 !important;}
+.tl-content.long{background:#E6F1FB !important;color:#0C447C !important;}
+.competitor-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;margin-bottom:16px;}
+.competitor-content{font-size:13px;color:#444441;line-height:1.6;}
+.competitor-content p{margin:0 0 8px;}
+.competitor-content p:last-child{margin-bottom:0;}
+.competitor-content b{color:#A32D2D;}
+.impact-row{border-radius:10px;overflow:hidden;margin-bottom:8px;display:flex;flex-direction:column;}
+.impact-label{width:100%;box-sizing:border-box;padding:8px 12px;text-align:left;font-size:11px;font-weight:600;}
+.impact-label.short{background:#FAEEDA;color:#854F0B;}
+.impact-label.mid{background:#E6F1FB;color:#0C447C;}
+.impact-label.ai{background:#EEEDFE;color:#3C3489;}
+.impact-content{background:#F1EFE8;flex:1;padding:10px 12px;font-size:13px;line-height:1.6;color:#2C2C2A;}
+.impact-content b{color:#A32D2D;}
+.source-note{font-size:11px;color:#888780;margin-bottom:8px;line-height:1.5;}
+.source-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.source-card a{color:#185FA5;text-decoration:none;font-size:12px;line-height:1.5;}
+@media(min-width:600px){
+.impact-row{flex-direction:row;}
+.impact-label{width:90px;min-width:90px;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px 4px;word-break:keep-all;}
+}
+</style>
+<div class="wrap">
+  <div class="summary-card">
+    <div class="summary-label">🔥 핵심 한줄 요약</div>
+    <div class="summary-body">중고차 유예형 할부 확대·렌터카 차령 완화·조달금리 부담이 오토금융 시장 변수로 부각</div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">📌 무슨 일이 일어나고 있나</div>
+    <div class="event-card">
+      <div class="event-text">중고차 <b>48개월</b> 유예형 할부 출시</div>
+    </div>
+    <div class="event-card">
+      <div class="event-text">렌터카 차령 <b>최대 2년</b> 연장 의결</div>
+    </div>
+    <div class="event-card" style="margin-bottom:16px;">
+      <div class="event-text">자동차 할부 신규취급 <b>11.1% 감소</b></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">💥 핵심 인사이트</div>
+    <div class="insight-opportunity">
+      <div class="insight-title">기회 요인</div>
+      <div class="insight-content">유예형 <b>중고차 할부</b> 상품군 확대 흐름.<br>렌터카 차령 연장으로 차량 활용기간 확대.</div>
+    </div>
+    <div class="insight-risk">
+      <div class="insight-title">위협/리스크 요인</div>
+      <div class="insight-content">여전채 <b>3년물 4.172%</b>로 조달 부담 요인.<br>유예형 상품의 만기 잔액·잔존가치 점검 필요.</div>
+    </div>
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-dot short"></div>
+        <div class="tl-label short">단기</div>
+        <div class="tl-content short">상품·금리 영향</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot mid"></div>
+        <div class="tl-label mid">중기</div>
+        <div class="tl-content mid">렌터카 차령 변화는 참고 사항.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot long"></div>
+        <div class="tl-label long">장기</div>
+        <div class="tl-content long">해당 없음</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">🏢 경쟁사 동향</div>
+    <div class="competitor-card">
+      <div class="competitor-content">
+        <p>현대캐피탈은 현대 인증중고차에 차량가격 <b>46%</b>를 만기 유예하는 <b>48개월</b> 차량반납유예형 할부 출시.</p>
+        <p>KB캐피탈의 렌터카 등록대수는 <b>2025년 말 5만981대</b>에서 <b>2026년 9월 말 5만8424대</b>로 14.6% 증가.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">🎯 영향도 분석</div>
+    <div class="impact-row">
+      <div class="impact-label short"><b>단기 기회/리스크</b></div>
+      <div class="impact-content">현대캐피탈 사례는 <b>선수금 30%·48개월</b>, 그랜저 GN7 중고차 기준.<br>금리·잔존가치율은 기사에서 확인되지 않음.</div>
+    </div>
+    <div class="impact-row">
+      <div class="impact-label mid"><b>중기 고려사항</b></div>
+      <div class="impact-content">중형 렌터카 <b>5년→7년</b>, 대형 <b>8년→9년</b> 변경.<br>전기·수소차는 <b>9년</b> 차령기준 신설.</div>
+    </div>
+    <div class="impact-row" style="margin-bottom:16px;">
+      <div class="impact-label ai"><b>AI 분석 제안</b></div>
+      <div class="impact-content">자동차 할부 취급액·여전채 <b>3년물 금리</b> 후속 확인.<br>차령 개정 시행일·경과규정 일정은 기사에서 확인되지 않음.</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">🔗 출처 기사</div>
+    <div class="source-note">아래 출처 기사는 제목이 아닌 본문 내용을 기준으로 검토했으며,<br>현재 부서와 키워드에 실질적으로 관련된 내용만 선별·반영했습니다.</div>
+    <div class="source-card"><a href="https://www.etoday.co.kr/news/view/2652294" target="_blank">→ 현대캐피탈, 인증중고차에도 ‘차량반납유예형’ 할부⋯월 납입금 낮춘다</a></div>
+    <div class="source-card"><a href="https://sports.khan.co.kr/article/202611241441003?pt=nv" target="_blank">→ 렌터카 차령완화, 업계 노력 끝에 24일 국무회의 의결</a></div>
+    <div class="source-card"><a href="https://www.mt.co.kr/industry/2026/11/24/2026112313434773561" target="_blank">→ 외형은 정체, 이익은 성장…렌터카 빅2의 수익성 중심 전략</a></div>
+    <div class="source-card"><a href="https://www.dailian.co.kr/news/view/1718592/?sc=Naver" target="_blank">→ 카드사, 새 수익원 '할부금융' 키웠으나…10조 문턱서 '정체'</a></div>
+  </div>
+</div>
