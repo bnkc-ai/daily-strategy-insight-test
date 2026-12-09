@@ -73,14 +73,13 @@
       if (!file) { showError('잘못된 접근입니다.'); return; }
 
       try {
-        const [insightsRes, plaintext] = await Promise.all([
-          fetch('data/insights.json'),
+        // insights.json only feeds the meta card; if it cannot be loaded, still show the body.
+        const [insights, plaintext] = await Promise.all([
+          fetch('data/insights.json').then(r => r.ok ? r.json() : null).catch(() => null),
           DSIAuth.fetchEncrypted(file)
         ]);
 
-        if (!insightsRes.ok) throw new Error('insights.json 로드 실패');
-        const insights = await insightsRes.json();
-        const item = insights.find(i => i.path === file);
+        const item = Array.isArray(insights) ? insights.find(i => i.path === file) : null;
 
         if (item) renderMeta(item);
         else document.getElementById('meta-card').style.display = 'none';
