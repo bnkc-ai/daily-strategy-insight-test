@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="robots" content="noindex">
+  <title>BNK 캐피탈 전략 인사이트 · 준비 중</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      background: #EEF2F8;
+      color: #0A1628;
+      font-family: -apple-system, 'Malgun Gothic', 'Noto Sans KR', sans-serif;
+    }
+    .header { background: #0A1628; padding: 14px 20px; }
+    .brand { display: flex; align-items: center; gap: 12px; color: #fff; font-weight: 600; font-size: 16px; }
+    .wrap { flex: 1; display: flex; align-items: center; justify-content: center; padding: 24px 16px; }
+    .card {
+      width: 100%; max-width: 440px; text-align: center;
+      background: #fff; border: 1px solid #DDE3EE; border-radius: 14px;
+      padding: 40px 24px; box-shadow: 0 4px 16px rgba(10,22,40,.10);
+    }
+    .icon { font-size: 44px; margin-bottom: 16px; }
+    h1 { font-size: 20px; line-height: 1.4; margin-bottom: 10px; }
+    p { font-size: 14px; line-height: 1.7; color: #4A6080; }
+    .btn {
+      display: inline-block; margin-top: 24px; padding: 12px 28px;
+      background: #1456D1; color: #fff; border-radius: 10px;
+      text-decoration: none; font-size: 14px; font-weight: 600;
+    }
+    footer { text-align: center; padding: 16px 20px; font-size: 12px; color: #999; }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="brand">
+      <svg width="34" height="34" viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect width="38" height="38" rx="9" fill="#C41313"/>
+        <path d="M0 26H38V29C38 33.9706 33.9706 38 29 38H9C4.02944 38 0 33.9706 0 29V26Z" fill="#720000"/>
+        <text x="19" y="23" font-family="Arial Black,Helvetica Neue,sans-serif" font-weight="900" font-size="16" fill="white" text-anchor="middle">BNK</text>
+        <text x="19" y="34" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="5.5" fill="white" text-anchor="middle" letter-spacing="1.5">CAPITAL</text>
+      </svg>
+      <span>전략 인사이트</span>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="card">
+      <div class="icon">📰</div>
+      <h1>뉴스 전략인사이트를 준비 중입니다</h1>
+      <p>곧 업데이트됩니다.<br>잠시 후 다시 확인해 주세요.</p>
+      <a id="home" class="btn" href="/">홈으로</a>
+    </div>
+  </main>
+  <footer>BNK 캐피탈 전략 인사이트</footer>
+  <script>
+    // GitHub Pages project site: the site root is /<repo>/ ; custom domain: /
+    (function () {
+      var base = location.hostname.indexOf('github.io') !== -1
+        ? '/' + location.pathname.split('/')[1] + '/'
+        : '/';
+      document.getElementById('home').href = base + 'index.html';
+    })();
+  </script>
+</body>
+</html>
