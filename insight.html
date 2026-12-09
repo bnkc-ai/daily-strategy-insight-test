@@ -73,13 +73,14 @@
       if (!file) { showError('잘못된 접근입니다.'); return; }
 
       try {
-        // insights.json only feeds the meta card; if it cannot be loaded, still show the body.
+        // insights.json must load; otherwise show the "preparing" notice (same as a missing file).
         const [insights, plaintext] = await Promise.all([
           fetch('data/insights.json').then(r => r.ok ? r.json() : null).catch(() => null),
           DSIAuth.fetchEncrypted(file)
         ]);
 
-        const item = Array.isArray(insights) ? insights.find(i => i.path === file) : null;
+        if (!Array.isArray(insights)) throw new Error('PREPARING: insights.json');
+        const item = insights.find(i => i.path === file);
 
         if (item) renderMeta(item);
         else document.getElementById('meta-card').style.display = 'none';
@@ -89,7 +90,7 @@
         if (item) document.title = `${(({'global':'글로벌'})[item.category] || item.categoryName)} 전략인사이트 · ${item.date}`;
       } catch (e) {
         console.error(e);
-        if (/\(404\)/.test(e.message)) showPreparing();
+        if (/\(404\)|^PREPARING:/.test(e.message)) showPreparing();
         else showError(`인사이트 파일을 불러오지 못했습니다. (${e.message})`);
       }
     }
