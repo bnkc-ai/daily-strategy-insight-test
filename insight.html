@@ -90,7 +90,8 @@
         if (item) document.title = `${(({'global':'글로벌'})[item.category] || item.categoryName)} 전략인사이트 · ${item.date}`;
       } catch (e) {
         console.error(e);
-        showError(`인사이트 파일을 불러오지 못했습니다. (${e.message})`);
+        if (/\(404\)/.test(e.message)) showPreparing();
+        else showError(`인사이트 파일을 불러오지 못했습니다. (${e.message})`);
       }
     }
 
@@ -106,6 +107,12 @@
           <span class="meta-footer-inline">${item.date}&nbsp;·&nbsp;${item.time} 게시</span>
         </div>
       `;
+    }
+
+    function showPreparing() {
+      document.getElementById('meta-card').style.display = 'none';
+      document.getElementById('content-card').innerHTML =
+        '<div class="empty-state"><div class="empty-icon">📰</div><strong>뉴스 전략인사이트를 준비 중입니다</strong><br>곧 업데이트됩니다. 잠시 후 다시 확인해 주세요.</div>';
     }
 
     function showError(msg) {
