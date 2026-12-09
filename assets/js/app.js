@@ -50,7 +50,7 @@ async function loadInsights() {
   } catch (e) {
     console.error('loadInsights failed:', e);
     document.getElementById('archive-list').innerHTML =
-      '<div class="empty-state"><div class="empty-icon">⚠️</div>인사이트 데이터를 불러오지 못했습니다.</div>';
+      '<div class="empty-state"><div class="empty-icon">📰</div><strong>뉴스 전략인사이트를 준비 중입니다</strong><br>곧 업데이트됩니다. 잠시 후 다시 확인해 주세요.</div>';
   }
 }
 
