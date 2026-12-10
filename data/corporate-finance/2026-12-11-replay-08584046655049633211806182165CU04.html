@@ -1,0 +1,130 @@
+<style>
+body{background:#F5F4F0;font-family:-apple-system,'Malgun Gothic',sans-serif;}
+.wrap{max-width:100%;margin:0;padding:0;}
+.section{margin-bottom:16px;}
+.section-title{font-size:13px;font-weight:600;color:#2C2C2A;margin-bottom:8px;}
+.summary-card{background:#FCEBEB;border-left:4px solid #A32D2D;border-radius:0;padding:14px 16px;margin-bottom:16px;}
+.summary-label{font-size:11px;font-weight:600;color:#A32D2D;margin-bottom:6px;}
+.summary-body{font-size:15px;line-height:1.6;color:#501313;}
+.event-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;border-left:3px solid #888780;margin-bottom:8px;}
+.event-text{font-size:13px;line-height:1.6;color:#2C2C2A;}
+.event-text b{color:#A32D2D;}
+.insight-opportunity{background:#E1F5EE;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.insight-risk{background:#FCEBEB;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.insight-title{font-size:11px;font-weight:600;margin-bottom:4px;}
+.insight-opportunity .insight-title{color:#0F6E56;}
+.insight-risk .insight-title{color:#A32D2D;}
+.insight-content{font-size:13px;line-height:1.6;color:#2C2C2A;}
+.insight-risk b{color:#A32D2D;}
+.timeline{position:relative;padding-left:20px;margin-bottom:16px;}
+.timeline::before{content:'';position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:#D3D1C7;}
+.tl-item{position:relative;margin-bottom:12px;}
+.tl-item:last-child{margin-bottom:0;}
+.tl-dot{position:absolute;left:-20px;top:6px;width:14px;height:14px;border-radius:50%;}
+.tl-dot.short{background:#A32D2D;}
+.tl-dot.mid{background:#BA7517;}
+.tl-dot.long{background:#185FA5;}
+.tl-label{font-size:11px;font-weight:600;margin-bottom:3px;}
+.tl-label.short{color:#A32D2D;}
+.tl-label.mid{color:#BA7517;}
+.tl-label.long{color:#185FA5;}
+.tl-content{font-size:12px !important;line-height:1.5;border-radius:8px !important;padding:8px 10px !important;}
+.tl-content.short{background:#FCEBEB !important;color:#501313 !important;}
+.tl-content.mid{background:#FAEEDA !important;color:#633806 !important;}
+.tl-content.long{background:#E6F1FB !important;color:#0C447C !important;}
+.competitor-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;margin-bottom:16px;}
+.competitor-content{font-size:13px;color:#444441;line-height:1.6;}
+.competitor-content b{color:#A32D2D;}
+.impact-row{border-radius:10px;overflow:hidden;margin-bottom:8px;display:flex;flex-direction:column;}
+.impact-label{width:100%;box-sizing:border-box;padding:8px 12px;text-align:left;font-size:11px;font-weight:600;}
+.impact-label.short{background:#FAEEDA;color:#854F0B;}
+.impact-label.mid{background:#E6F1FB;color:#0C447C;}
+.impact-label.ai{background:#EEEDFE;color:#3C3489;}
+.impact-content{background:#F1EFE8;flex:1;padding:10px 12px;font-size:13px;line-height:1.6;color:#2C2C2A;}
+.impact-content b{color:#A32D2D;}
+.source-note{font-size:11px;color:#888780;margin-bottom:8px;line-height:1.5;}
+.source-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.source-card a{color:#185FA5;text-decoration:none;font-size:12px;line-height:1.5;}
+@media(min-width:600px){
+.impact-row{flex-direction:row;}
+.impact-label{width:90px;min-width:90px;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px 4px;word-break:keep-all;}
+}
+</style>
+<div class="wrap">
+  <div class="summary-card">
+    <div class="summary-label">🔥 핵심 한줄 요약</div>
+    <div class="summary-body">비주거 PF 자기자본비율 2027년 5%에서 2030년 20%로 단계 상향 추진</div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">📌 무슨 일이 일어나고 있나</div>
+    <div class="event-card">
+      <div class="event-text">한국건설산업연구원에 따르면 정부는 비주거 PF 사업장의 자기자본비율 기준을 2027년 5%에서 2030년 20%로 단계적으로 높이고, 주거사업장은 2029년 5%에서 2032년 20%로 상향할 계획이다.</div>
+    </div>
+    <div class="event-card">
+      <div class="event-text">KDI가 2021~2023년 약 300개 PF 사업장을 분석한 결과 시행사 평균 자기자본비율은 3.2%였으며, 지방 사업장은 2.3%로 수도권 3.9%보다 낮았다. 건산연은 시공사 신용·담보 의존에서 운영수익 중심 사업성 평가로의 전환을 제안했다.</div>
+    </div>
+    <div class="event-card" style="margin-bottom:16px;">
+      <div class="event-text">기업 신용 측면에서는 엔켐이 2026년 12월 9일 기업회생절차 개시를 신청하면서 한국기업평가가 제14회 무보증사채 신용등급을 'CCC(부정적 검토)'에서 채무불이행을 의미하는 'D'로 하향했다. 포스코이앤씨는 2026년 9월 말 송도개발 PF 보증잔액 3372억원에 대해 2027년 4월 차환을 추진할 계획이다.</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">💥 핵심 인사이트</div>
+    <div class="insight-opportunity">
+      <div class="insight-title"><b>기회 요인</b></div>
+      <div class="insight-content">PF 자본구조 개선 — 건산연은 시행사 자기자본 확충과 운영수익 중심 심사, 리츠·펀드·STO 등 조달경로 다변화를 제안했다.</div>
+    </div>
+    <div class="insight-risk">
+      <div class="insight-title"><b>위협/리스크 요인</b></div>
+      <div class="insight-content">기업 신용·PF 부담 — 건설기업의 이자보상배율 1배 미만 비중이 2021년 4.5%에서 2025년 11.3%로 확대됐고, 엔켐은 회생 신청 후 회사채 등급이 D로 하향됐다.</div>
+    </div>
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-dot short"></div>
+        <div class="tl-label short">단기</div>
+        <div class="tl-content short">엔켐의 회생절차 개시 여부와 포스코이앤씨의 2027년 4월 PF 차환 추진이 예정돼 있다.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot mid"></div>
+        <div class="tl-label mid">중기</div>
+        <div class="tl-content mid">비주거 PF 자기자본비율 5% 기준이 2027년부터 적용될 계획이다.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot long"></div>
+        <div class="tl-label long">장기</div>
+        <div class="tl-content long">비주거 PF는 2030년, 주거 PF는 2032년 자기자본비율 20% 기준을 목표로 단계 상향될 계획이다.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">🏢 경쟁사 동향</div>
+    <div class="competitor-card">
+      <div class="competitor-content">금일 수집 기사 검토 결과, 현재 부서와 키워드에 실질적으로 관련된 경쟁사 동향은 별도로 확인되지 않았습니다.</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">🎯 영향도 분석</div>
+    <div class="impact-row">
+      <div class="impact-label short"><b>단기 기회/리스크</b></div>
+      <div class="impact-content">PF·기업신용 모니터링 — 엔켐 회생절차 개시 결정 및 신용등급 변동, 송도개발 PF 3372억원의 2027년 4월 차환 진행 상황.</div>
+    </div>
+    <div class="impact-row">
+      <div class="impact-label mid"><b>중기 고려사항</b></div>
+      <div class="impact-content">PF 여신 구조 — 2027년 비주거사업장 자기자본비율 5% 적용 일정과 복합개발사업 세부 판정 기준, HUG 보증배수 90배 한시 적용 종료 일정.</div>
+    </div>
+    <div class="impact-row" style="margin-bottom:16px;">
+      <div class="impact-label ai"><b>AI 분석 제안</b></div>
+      <div class="impact-content">PF 여신 — 자기자본비율 단계 상향 관련 정부 세부 시행기준·PF 통합정보시스템 일정을 추적. 기업여신 — 회생 신청 기업의 법원 개시결정과 신용평가사 등급·차입금 변동 공시를 연계 확인.</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">🔗 출처 기사</div>
+    <div class="source-card"><a href="https://www.newspim.com/news/view/20261210001163" target="_blank">→ PF 제도 손봤지만 시공사 보증 의존 여전…"건설금융 구조 바꿔야"</a></div>
+    <div class="source-card"><a href="https://www.newsis.com/view/NISX20261210_0003903961" target="_blank">→ 한기평, '회생 신청' 엔켐 신용등급 'D'로 강등</a></div>
+    <div class="source-card"><a href="https://www.bloter.net/news/articleView.html?idxno=681009" target="_blank">→ 포스코이앤씨, 송도개발 PF 보증 1조 덜었다</a></div>
+  </div>
+</div>
