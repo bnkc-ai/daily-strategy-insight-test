@@ -1,0 +1,131 @@
+<style>
+body{background:#F5F4F0;font-family:-apple-system,'Malgun Gothic',sans-serif;}
+.wrap{max-width:100%;margin:0;padding:0;}
+.section{margin-bottom:16px;}
+.section-title{font-size:13px;font-weight:600;color:#2C2C2A;margin-bottom:8px;}
+.summary-card{background:#FCEBEB;border-left:4px solid #A32D2D;border-radius:0;padding:14px 16px;margin-bottom:16px;}
+.summary-label{font-size:11px;font-weight:600;color:#A32D2D;margin-bottom:6px;}
+.summary-body{font-size:15px;line-height:1.6;color:#501313;}
+.event-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;border-left:3px solid #888780;margin-bottom:8px;}
+.event-text{font-size:13px;line-height:1.6;color:#2C2C2A;}
+.event-text b{color:#A32D2D;}
+.insight-opportunity{background:#E1F5EE;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.insight-risk{background:#FCEBEB;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.insight-title{font-size:11px;font-weight:600;margin-bottom:4px;}
+.insight-opportunity .insight-title{color:#0F6E56;}
+.insight-risk .insight-title{color:#A32D2D;}
+.insight-content{font-size:13px;line-height:1.6;color:#2C2C2A;}
+.insight-risk b{color:#A32D2D;}
+.timeline{position:relative;padding-left:20px;margin-bottom:16px;}
+.timeline::before{content:'';position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:#D3D1C7;}
+.tl-item{position:relative;margin-bottom:12px;}
+.tl-item:last-child{margin-bottom:0;}
+.tl-dot{position:absolute;left:-20px;top:6px;width:14px;height:14px;border-radius:50%;}
+.tl-dot.short{background:#A32D2D;}
+.tl-dot.mid{background:#BA7517;}
+.tl-dot.long{background:#185FA5;}
+.tl-label{font-size:11px;font-weight:600;margin-bottom:3px;}
+.tl-label.short{color:#A32D2D;}
+.tl-label.mid{color:#BA7517;}
+.tl-label.long{color:#185FA5;}
+.tl-content{font-size:12px !important;line-height:1.5;border-radius:8px !important;padding:8px 10px !important;}
+.tl-content.short{background:#FCEBEB !important;color:#501313 !important;}
+.tl-content.mid{background:#FAEEDA !important;color:#633806 !important;}
+.tl-content.long{background:#E6F1FB !important;color:#0C447C !important;}
+.competitor-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;margin-bottom:16px;}
+.competitor-content{font-size:13px;color:#444441;line-height:1.6;}
+.competitor-content b{color:#A32D2D;}
+.impact-row{border-radius:10px;overflow:hidden;margin-bottom:8px;display:flex;flex-direction:column;}
+.impact-label{width:100%;box-sizing:border-box;padding:8px 12px;text-align:left;font-size:11px;font-weight:600;}
+.impact-label.short{background:#FAEEDA;color:#854F0B;}
+.impact-label.mid{background:#E6F1FB;color:#0C447C;}
+.impact-label.ai{background:#EEEDFE;color:#3C3489;}
+.impact-content{background:#F1EFE8;flex:1;padding:10px 12px;font-size:13px;line-height:1.6;color:#2C2C2A;}
+.impact-content b{color:#A32D2D;}
+.source-note{font-size:11px;color:#888780;margin-bottom:8px;line-height:1.5;}
+.source-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.source-card a{color:#185FA5;text-decoration:none;font-size:12px;line-height:1.5;}
+@media(min-width:600px){
+.impact-row{flex-direction:row;}
+.impact-label{width:90px;min-width:90px;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px 4px;word-break:keep-all;}
+}
+</style>
+<div class="wrap">
+  <div class="summary-card">
+    <div class="summary-label">🔥 핵심 한줄 요약</div>
+    <div class="summary-body">한·미 기준금리 인상 기조 속 캐피탈 PF 건전성·시장성 조달 부담 지속</div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">📌 무슨 일이 일어나고 있나</div>
+    <div class="event-card">
+      <div class="event-text">미 연준은 12월 9일 기준금리를 연 4.00~4.25%로 0.25%p 인상했고, 점도표의 2027년 말 기준금리 전망 중간값을 4.1%에서 4.6%로 상향했다. 전망 점 18개 중 9개는 2027년 두 차례, 8개는 세 차례 추가 인상을 반영했다.</div>
+    </div>
+    <div class="event-card">
+      <div class="event-text">한국은행은 11월 26일 기준금리를 연 3.25%로 인상했다. 금통위원의 6개월 후 조건부 기준금리 전망 점 21개 가운데 3.50%가 8개, 3.75%가 7개, 3.25%가 6개로 제시됐다.</div>
+    </div>
+    <div class="event-card" style="margin-bottom:16px;">
+      <div class="event-text">나이스신용평가 집계상 신용등급을 보유한 캐피탈사 27곳의 부동산 PF 잔액은 2026년 6월 말 18조4000억원으로 2022년 말 대비 32.4% 감소했지만, 고정이하여신 비율은 2025년 말 5.7%에서 2026년 6월 말 7.2%로 상승했다. 10~12월에도 여러 캐피탈사의 회수의문·추정손실 채권 수시공시가 이어졌다.</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">💥 핵심 인사이트</div>
+    <div class="insight-opportunity">
+      <div class="insight-title"><b>기회 요인</b></div>
+      <div class="insight-content">조달 다변화 사례 — 현대캐피탈은 유로화 공모채, 김치본드, KOFR 연계 변동금리채권 등을 활용했으며 해외사업 확대에 맞춰 본사 중심 통합 조달 관리체계를 강화할 계획이라고 밝혔다.</div>
+    </div>
+    <div class="insight-risk">
+      <div class="insight-title"><b>위협/리스크 요인</b></div>
+      <div class="insight-content">캐피탈 PF 건전성 — PF 잔액 축소에도 고정이하여신 비율이 상승했고, 기사에서는 금리 상승에 따른 시행사 차환 지연과 신규 부실에 따른 대손·조달비용 압력을 부담 요인으로 제시했다.</div>
+    </div>
+    <div class="section-title"><b>영향 시점</b></div>
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-dot short"></div>
+        <div class="tl-label short">단기</div>
+        <div class="tl-content short">한국은행의 6개월 후 조건부 기준금리 전망은 3.25~3.75% 범위에 분포한다.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot mid"></div>
+        <div class="tl-label mid">중기</div>
+        <div class="tl-content mid">해당 없음.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot long"></div>
+        <div class="tl-label long">장기</div>
+        <div class="tl-content long">해당 없음.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">🏢 경쟁사 동향</div>
+    <div class="competitor-card">
+      <div class="competitor-content">현대캐피탈은 2026년 1월 5억 유로 규모 첫 유로화 공모채를 발행하고 김치본드와 KOFR 연계 변동금리채권도 활용했으며, 해외 금융사업 확대에 따라 본사 중심 통합 조달 관리체계를 강화할 계획이라고 밝혔다.</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">🎯 영향도 분석</div>
+    <div class="impact-row">
+      <div class="impact-label short"><b>단기 기회/리스크</b></div>
+      <div class="impact-content">시장성 조달 여건 — 여전채 발행금리·스프레드와 캐피탈사별 신규 부실채권 수시공시 추이.</div>
+    </div>
+    <div class="impact-row">
+      <div class="impact-label mid"><b>중기 고려사항</b></div>
+      <div class="impact-content">부동산금융 건전성 — 캐피탈 업권 PF 잔액·고정이하여신 비율·대손비용과 만기 차환 동향.</div>
+    </div>
+    <div class="impact-row" style="margin-bottom:16px;">
+      <div class="impact-label ai"><b>AI 분석 제안</b></div>
+      <div class="impact-content">조달 수단 — 여전채·ABS 등 발행금리와 만기구조 비교. 부동산 여신 — 신용평가사 정기자료와 캐피탈사 공시의 PF 고정이하여신·충당금 지표 추적.</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">🔗 출처 기사</div>
+    <div class="source-card"><a href="https://www.mt.co.kr/economy/2026/12/11/2026121014424736468" target="_blank">→ 美·韓 나란히 금리전망 상향…내년 韓 기준금리 3.75% 찍나</a></div>
+    <div class="source-card"><a href="https://www.fnnews.com/news/202612101828275847" target="_blank">→ 덜어내도 또 쌓이네… 캐피탈사 신규 부실채권 공포</a></div>
+    <div class="source-card"><a href="https://www.lawissue.co.kr/view.php?ud=202612102324433917204ead0791_12" target="_blank">→ 현대캐피탈, 글로벌 IR서 해외 사업·자금 조달 전략 공유</a></div>
+  </div>
+</div>
