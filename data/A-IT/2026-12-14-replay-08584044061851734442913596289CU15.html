@@ -1,0 +1,133 @@
+<style>
+body{background:#F5F4F0;font-family:-apple-system,'Malgun Gothic',sans-serif;}
+.wrap{max-width:100%;margin:0;padding:0;}
+.section{margin-bottom:16px;}
+.section-title{font-size:13px;font-weight:600;color:#2C2C2A;margin-bottom:8px;}
+.summary-card{background:#FCEBEB;border-left:4px solid #A32D2D;border-radius:0;padding:14px 16px;margin-bottom:16px;}
+.summary-label{font-size:11px;font-weight:600;color:#A32D2D;margin-bottom:6px;}
+.summary-body{font-size:15px;line-height:1.6;color:#501313;}
+.event-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;border-left:3px solid #888780;margin-bottom:8px;}
+.event-text{font-size:13px;line-height:1.6;color:#2C2C2A;}
+.event-text b{color:#A32D2D;}
+.insight-opportunity{background:#E1F5EE;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.insight-risk{background:#FCEBEB;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.insight-title{font-size:11px;font-weight:600;margin-bottom:4px;}
+.insight-opportunity .insight-title{color:#0F6E56;}
+.insight-risk .insight-title{color:#A32D2D;}
+.insight-content{font-size:13px;line-height:1.6;color:#2C2C2A;}
+.insight-risk b{color:#A32D2D;}
+.timeline{position:relative;padding-left:20px;margin-bottom:16px;}
+.timeline::before{content:'';position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:#D3D1C7;}
+.tl-item{position:relative;margin-bottom:12px;}
+.tl-item:last-child{margin-bottom:0;}
+.tl-dot{position:absolute;left:-20px;top:6px;width:14px;height:14px;border-radius:50%;}
+.tl-dot.short{background:#A32D2D;}
+.tl-dot.mid{background:#BA7517;}
+.tl-dot.long{background:#185FA5;}
+.tl-label{font-size:11px;font-weight:600;margin-bottom:3px;}
+.tl-label.short{color:#A32D2D;}
+.tl-label.mid{color:#BA7517;}
+.tl-label.long{color:#185FA5;}
+.tl-content{font-size:12px !important;line-height:1.5;border-radius:8px !important;padding:8px 10px !important;}
+.tl-content.short{background:#FCEBEB !important;color:#501313 !important;}
+.tl-content.mid{background:#FAEEDA !important;color:#633806 !important;}
+.tl-content.long{background:#E6F1FB !important;color:#0C447C !important;}
+.competitor-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;margin-bottom:16px;}
+.competitor-content{font-size:13px;color:#444441;line-height:1.6;}
+.competitor-content b{color:#A32D2D;}
+.impact-row{border-radius:10px;overflow:hidden;margin-bottom:8px;display:flex;flex-direction:column;}
+.impact-label{width:100%;box-sizing:border-box;padding:8px 12px;text-align:left;font-size:11px;font-weight:600;}
+.impact-label.short{background:#FAEEDA;color:#854F0B;}
+.impact-label.mid{background:#E6F1FB;color:#0C447C;}
+.impact-label.ai{background:#EEEDFE;color:#3C3489;}
+.impact-content{padding:10px 12px;font-size:13px;line-height:1.6;color:#2C2C2A;background:#F1EFE8;flex:1;}
+.impact-content b{color:#A32D2D;}
+.source-note{font-size:11px;color:#888780;margin-bottom:8px;line-height:1.5;}
+.source-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.source-card a{color:#185FA5;text-decoration:none;font-size:12px;line-height:1.5;}
+@media(min-width:600px){
+.impact-row{flex-direction:row;}
+.impact-label{width:90px;min-width:90px;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px 4px;word-break:keep-all;}
+}
+</style>
+<div class="wrap">
+  <div class="summary-card">
+    <div class="summary-label">🔥 핵심 한줄 요약</div>
+    <div class="summary-body">정부, 금융거래·결제 등 고위험 시스템부터 양자내성암호 전환 권고</div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">📌 무슨 일이 일어나고 있나</div>
+    <div class="event-card">
+      <div class="event-text">과학기술정보통신부와 KISA는 ‘민간 양자내성암호 전환 가이드’ 초안을 공개하고 개인정보·금융거래 등 보안 위험이 큰 시스템을 우선 전환 대상으로 제시했다.</div>
+    </div>
+    <div class="event-card">
+      <div class="event-text">가이드 초안은 시스템별 보안 위험도와 전환 비용·기술 난도를 평가하도록 하고, 즉시 전환이 어려우면 공급업체 협의와 외부 접근 제한·네트워크 분리 등 임시 보안 조치를 적용하도록 제시했다.</div>
+    </div>
+    <div class="event-card" style="margin-bottom:16px;">
+      <div class="event-text">토스증권은 머신러닝 기반 이상행위 탐지 기술을 자체 개발해 연관된 공격 시도를 탐지하고 있으며, SaaS형 AI 활용과 망분리 규제 간 제약도 보안 과제로 제시했다.</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">💥 핵심 인사이트</div>
+    <div class="insight-opportunity">
+      <div class="insight-title"><b>기회 요인</b></div>
+      <div class="insight-content">PQC 전환 가이드 초안이 위험도 기반 우선순위 설정과 단계적 전환 방식을 제시해 금융 IT의 암호체계·보안 아키텍처 점검 기준으로 참고할 수 있다.</div>
+    </div>
+    <div class="insight-risk">
+      <div class="insight-title"><b>위협/리스크 요인</b></div>
+      <div class="insight-content">장기 보호 개인정보·금융거래 시스템은 우선 전환 대상으로 제시됐으며, 가이드 초안에는 기업의 전환 비용을 지원할 구체적인 재정 대책이 포함되지 않았다.</div>
+    </div>
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-dot short"></div>
+        <div class="tl-label short">단기</div>
+        <div class="tl-content short">정부가 민간 양자내성암호 전환 가이드 초안을 공개한 상태다.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot mid"></div>
+        <div class="tl-label mid">중기</div>
+        <div class="tl-content mid">토스증권은 2027년 보안점검 주기를 주·일 단위까지 단축하는 것을 목표로 제시했다.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot long"></div>
+        <div class="tl-label long">장기</div>
+        <div class="tl-content long">해당 없음</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">🏢 경쟁사 동향</div>
+    <div class="competitor-card">
+      <div class="competitor-content">토스증권은 2026년 머신러닝 기반 이상행위 탐지 기술을 자체 개발해 개별 공격 시도 간 연관성을 분석하는 보안체계를 구축했다. 토스증권은 오픈 API 기반 주식거래에서 AI 에이전트 접근이 늘어남에 따라 접속 후 행동을 시간순으로 분석하는 방식으로 탐지 체계를 고도화하고 있다.</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">🎯 영향도 분석</div>
+    <div class="impact-row">
+      <div class="impact-label short"><b>단기 기회/리스크</b></div>
+      <div class="impact-content">PQC 적용 범위 — 금융거래·결제, 개인정보 등 우선 대상 시스템과 위험도 평가 기준.</div>
+    </div>
+    <div class="impact-row">
+      <div class="impact-label mid"><b>중기 고려사항</b></div>
+      <div class="impact-content">AI·SaaS 보안통제 — 망분리 규제 변화와 금융회사의 이상행위 탐지·접근통제 적용 사례.</div>
+    </div>
+    <div class="impact-row" style="margin-bottom:16px;">
+      <div class="impact-label ai"><b>AI 분석 제안</b></div>
+      <div class="impact-content">암호체계 전환 — 과기정통부·KISA PQC 가이드 최종안 및 금융거래 시스템 적용 요건. AI 업무환경 — 금융당국 망분리 관련 제도 변경과 SaaS·AI 서비스 보안통제 요건.</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">🔗 출처 기사</div>
+    <div class="source-card">
+      <a href="https://www.segye.com/newsView/20261213508130?OutUrl=naver" target="_blank">→ 금융·결제 시스템부터 ‘양자내성암호’ 전환</a>
+    </div>
+    <div class="source-card">
+      <a href="https://www.fnnews.com/news/202612131859356152" target="_blank">→ "해킹 막던 금융권 망분리… AI시대엔 변화 필요하죠"[fn 이사람]</a>
+    </div>
+  </div>
+</div>
