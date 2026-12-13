@@ -1,0 +1,128 @@
+<style>
+body{background:#F5F4F0;font-family:-apple-system,'Malgun Gothic',sans-serif;}
+.wrap{max-width:100%;margin:0;padding:0;}
+.section{margin-bottom:16px;}
+.section-title{font-size:13px;font-weight:600;color:#2C2C2A;margin-bottom:8px;}
+.summary-card{background:#FCEBEB;border-left:4px solid #A32D2D;border-radius:0;padding:14px 16px;margin-bottom:16px;}
+.summary-label{font-size:11px;font-weight:600;color:#A32D2D;margin-bottom:6px;}
+.summary-body{font-size:15px;line-height:1.6;color:#501313;}
+.event-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;border-left:3px solid #888780;margin-bottom:8px;}
+.event-text{font-size:13px;line-height:1.6;color:#2C2C2A;}
+.event-text b{color:#A32D2D;}
+.insight-opportunity{background:#E1F5EE;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.insight-risk{background:#FCEBEB;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.insight-title{font-size:11px;font-weight:600;margin-bottom:4px;}
+.insight-opportunity .insight-title{color:#0F6E56;}
+.insight-risk .insight-title{color:#A32D2D;}
+.insight-content{font-size:13px;line-height:1.6;color:#2C2C2A;}
+.insight-risk b{color:#A32D2D;}
+.timeline{position:relative;padding-left:20px;margin-bottom:16px;}
+.timeline::before{content:'';position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:#D3D1C7;}
+.tl-item{position:relative;margin-bottom:12px;}
+.tl-item:last-child{margin-bottom:0;}
+.tl-dot{position:absolute;left:-20px;top:6px;width:14px;height:14px;border-radius:50%;}
+.tl-dot.short{background:#A32D2D;}
+.tl-dot.mid{background:#BA7517;}
+.tl-dot.long{background:#185FA5;}
+.tl-label{font-size:11px;font-weight:600;margin-bottom:3px;}
+.tl-label.short{color:#A32D2D;}
+.tl-label.mid{color:#BA7517;}
+.tl-label.long{color:#185FA5;}
+.tl-content{font-size:12px !important;line-height:1.5;border-radius:8px !important;padding:8px 10px !important;}
+.tl-content.short{background:#FCEBEB !important;color:#501313 !important;}
+.tl-content.mid{background:#FAEEDA !important;color:#633806 !important;}
+.tl-content.long{background:#E6F1FB !important;color:#0C447C !important;}
+.competitor-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;margin-bottom:16px;}
+.competitor-content{font-size:13px;color:#444441;line-height:1.6;}
+.competitor-content b{color:#A32D2D;}
+.impact-row{border-radius:10px;overflow:hidden;margin-bottom:8px;display:flex;flex-direction:column;}
+.impact-label{width:100%;padding:8px 12px;text-align:left;font-size:11px;font-weight:600;box-sizing:border-box;}
+.impact-label.short{background:#FAEEDA;color:#854F0B;}
+.impact-label.mid{background:#E6F1FB;color:#0C447C;}
+.impact-label.ai{background:#EEEDFE;color:#3C3489;}
+.impact-content{padding:10px 12px;font-size:13px;line-height:1.6;color:#2C2C2A;background:#F1EFE8;flex:1;}
+.impact-content b{color:#A32D2D;}
+.source-note{font-size:11px;color:#888780;margin-bottom:8px;line-height:1.5;}
+.source-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.source-card a{color:#185FA5;text-decoration:none;font-size:12px;line-height:1.5;}
+@media(min-width:600px){
+.impact-row{flex-direction:row;}
+.impact-label{width:90px;min-width:90px;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px 4px;word-break:keep-all;}
+}
+</style>
+<div class="wrap">
+  <div class="summary-card">
+    <div class="summary-label">🔥 핵심 한줄 요약</div>
+    <div class="summary-body">은행 기업대출 1463조원·중기 연체율 상승, 기업 차주의 금리·부실 부담 확대</div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">📌 무슨 일이 일어나고 있나</div>
+    <div class="event-card"><div class="event-text">한국은행의 ‘2026년 11월 금융시장 동향’에 따르면 11월 말 은행권 기업대출 잔액은 1463조원이며, 1~11월 증가액은 99조1000억원으로 전년 동기 57조1000억원을 웃돌았다. 10월 기업대출 평균금리는 연 4.55%로 전년 동월보다 0.59%p 상승했고, 잔액 기준 변동금리 비중은 74.7%로 13.1%p 확대됐다.</div></div>
+    <div class="event-card"><div class="event-text">기업대출 건전성 지표도 악화됐다. 5대 은행의 10월 말 중소기업대출 연체율 단순 평균은 0.69%로 전월보다 0.08%p 상승했고, 수협은행의 9월 말 기업 무수익여신은 2450억원으로 전년 동기 대비 74.3% 증가했다.</div></div>
+    <div class="event-card"><div class="event-text">PF에서는 사업장별 상환·신용보강 구조의 차이가 나타났다. 쌍용건설의 정비사업 외 PF 우발채무는 2025년 말 5384억원에서 2026년 9월 말 3570억원으로 34% 감소했다. 선광은 인천신항 1-2단계 PF 대출 3900억원과 관련해 자금보충·자금제공의무를 합산한 4400억원 규모 채무보증을 결정했으며, 공시상 보증기간은 2026년 12월 17일부터 2056년 12월 17일까지다.</div></div>
+    <div class="event-card" style="margin-bottom:16px;"><div class="event-text">기업구조조정촉진법의 2030년까지 일몰 연장 개정안이 국회에 계류 중이며, 기사에 따르면 개정안이 적기에 의결되지 않을 경우 2026년 12월 25일 이후 법에 따른 신규 워크아웃 개시가 불가능해진다. 유효기간 내 주채권은행이 금융채권자협의회 소집을 통보한 경우에는 해당 절차 종료·중단 때까지 현행법이 적용된다.</div></div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">💥 핵심 인사이트</div>
+    <div class="insight-opportunity">
+      <div class="insight-title"><b>기회 요인</b></div>
+      <div class="insight-content">PF 사업장의 분양대금 상환과 보증부 차환 사례가 확인됐다. 쌍용건설 통복동 사업장은 HUG 보증부 대출로 기존 PF를 전액 상환했고, 가재지구는 분양 중도금으로 PF 대출을 순차 상환 중이다.</div>
+    </div>
+    <div class="insight-risk">
+      <div class="insight-title"><b>위협/리스크 요인</b></div>
+      <div class="insight-content">기업대출 금리와 중소기업 연체율이 상승한 가운데 수협은행 기업 무수익여신도 증가했다. 대부업체 PF 관련 손실·차입금 연체와 대출채권 중복담보 사례도 나타나 비은행 기업여신의 담보·자금용도 관리가 쟁점으로 부각됐다.</div>
+    </div>
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-dot short"></div>
+        <div class="tl-label short">단기</div>
+        <div class="tl-content short">선광 PF 채무보증은 공시상 2026년 12월 17일부터 시작되며, 기촉법 개정안이 적기에 의결되지 않으면 12월 25일 이후 법에 따른 신규 워크아웃 개시가 중단된다.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot mid"></div>
+        <div class="tl-label mid">중기</div>
+        <div class="tl-content mid">해당 없음.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot long"></div>
+        <div class="tl-label long">장기</div>
+        <div class="tl-content long">선광 PF 채무보증의 공시상 종료일은 2056년 12월 17일이며 실제 대출 실행·상환 일정에 따라 변경될 수 있다.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">🏢 경쟁사 동향</div>
+    <div class="competitor-card">
+      <div class="competitor-content">금일 수집 기사 검토 결과, 현재 부서와 키워드에 실질적으로 관련된 경쟁사 동향은 별도로 확인되지 않았습니다.</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">🎯 영향도 분석</div>
+    <div class="impact-row">
+      <div class="impact-label short"><b>단기 기회/리스크</b></div>
+      <div class="impact-content">기업여신 건전성 — 중소기업 연체율, 업종별 연체율 및 무수익여신 증감 추이.</div>
+    </div>
+    <div class="impact-row">
+      <div class="impact-label mid"><b>중기 고려사항</b></div>
+      <div class="impact-content">PF 신용보강 구조 — 분양률·PF 상환잔액·자금보충 및 채무보증 규모의 사업장별 변화.</div>
+    </div>
+    <div class="impact-row" style="margin-bottom:16px;">
+      <div class="impact-label ai"><b>AI 분석 제안</b></div>
+      <div class="impact-content">기업 구조조정 여신 — 기촉법 개정안 국회 의결 여부와 신규 워크아웃 적용 조건 추적. 기업·PF 여신 — 금융회사 및 차주의 담보 중복 여부, PF 우발채무·보증 관련 최신 공시 비교.</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">🔗 출처 기사</div>
+    <div class="source-card"><a href="https://www.kukinews.com/article/view/kuk202612110171?mtm_campaign=naver" target="_blank">→ 빨라지는 긴축 시계…기업도 은행도 ‘긴장’</a></div>
+    <div class="source-card"><a href="https://www.sedaily.com/article/20126011?ref=naver" target="_blank">→ 전사적 감축 노력에도...수협銀, 기업대출 부실 74% 급증</a></div>
+    <div class="source-card"><a href="https://dealsite.co.kr/articles/174388" target="_blank">→ 쌍용건설, ‘미분양 무덤’ 평택 성공 발판…PF 부담 덜었다</a></div>
+    <div class="source-card"><a href="https://www.vegannews.co.kr/news/article.html?no=421800" target="_blank">→ [종목 브리핑] 선광, 인천신항 1-2단계 PF에 4400억원 보증</a></div>
+    <div class="source-card"><a href="https://www.sedaily.com/article/20126136?ref=naver" target="_blank">→ 기업 신규 워크아웃 막힐판…공기업 ‘3% 청년고용’도 일몰 위기</a></div>
+    <div class="source-card"><a href="https://www.mt.co.kr/finance/2026/12/14/2026121319382517559" target="_blank">→ 'PF 부실'에 발목… 돈줄 막힌 대부업</a></div>
+  </div>
+</div>
