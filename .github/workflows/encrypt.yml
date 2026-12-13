@@ -39,13 +39,20 @@ jobs:
           run: python tools/encrypt.py --all
 
         - name: Commit encrypted files
+          env:
+            INSIGHT_PASSWORD: ${{ secrets.INSIGHT_PASSWORD || '0714' }}
           run: |
             git config user.name  'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-            if git diff --quiet; then
-              echo 'No changes to commit.'
-              exit 0
-            fi
-            git add data/
-            git commit -m 'chore: auto-encrypt data files [skip ci]'
-            git push
+            # push가 거부되면 최신 main을 받아 다시 암호화한 뒤 재시도
+            for i in 1 2 3 4 5; do
+              git fetch origin main
+              git reset --hard origin/main
+              python tools/encrypt.py --all
+              if git diff --quiet; then echo 'No changes to commit.'; exit 0; fi
+              git add data/
+              git commit -m 'chore: auto-encrypt data files [skip ci]'
+              if git push origin HEAD:main; then exit 0; fi
+              echo "push rejected, retry $i"; sleep $((i*3))
+            done
+            exit 1
