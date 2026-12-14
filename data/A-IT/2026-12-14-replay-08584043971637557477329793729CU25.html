@@ -1,0 +1,110 @@
+<style>
+body{background:#F5F4F0;font-family:-apple-system,'Malgun Gothic',sans-serif;}
+.wrap{max-width:100%;margin:0;padding:0;}
+.section{margin-bottom:16px;}
+.section-title{font-size:13px;font-weight:600;color:#2C2C2A;margin-bottom:8px;}
+.summary-card{background:#FCEBEB;border-left:4px solid #A32D2D;border-radius:0;padding:14px 16px;margin-bottom:16px;}
+.summary-label{font-size:11px;font-weight:600;color:#A32D2D;margin-bottom:6px;}
+.summary-body{font-size:15px;line-height:1.6;color:#501313;}
+.event-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;border-left:3px solid #888780;margin-bottom:8px;}
+.event-text{font-size:13px;line-height:1.6;color:#2C2C2A;}
+.event-text b{color:#A32D2D;}
+.insight-opportunity{background:#E1F5EE;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.insight-risk{background:#FCEBEB;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.insight-title{font-size:11px;font-weight:600;margin-bottom:4px;}
+.insight-opportunity .insight-title{color:#0F6E56;}
+.insight-risk .insight-title{color:#A32D2D;}
+.insight-content{font-size:13px;line-height:1.6;color:#2C2C2A;}
+.insight-risk b{color:#A32D2D;}
+.timeline{position:relative;padding-left:20px;margin-bottom:16px;}
+.timeline::before{content:'';position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:#D3D1C7;}
+.tl-item{position:relative;margin-bottom:12px;}
+.tl-item:last-child{margin-bottom:0;}
+.tl-dot{position:absolute;left:-20px;top:6px;width:14px;height:14px;border-radius:50%;}
+.tl-dot.short{background:#A32D2D;}
+.tl-dot.mid{background:#BA7517;}
+.tl-dot.long{background:#185FA5;}
+.tl-label{font-size:11px;font-weight:600;margin-bottom:3px;}
+.tl-label.short{color:#A32D2D;}
+.tl-label.mid{color:#BA7517;}
+.tl-label.long{color:#185FA5;}
+.tl-content{font-size:12px !important;line-height:1.5;border-radius:8px !important;padding:8px 10px !important;}
+.tl-content.short{background:#FCEBEB !important;color:#501313 !important;}
+.tl-content.mid{background:#FAEEDA !important;color:#633806 !important;}
+.tl-content.long{background:#E6F1FB !important;color:#0C447C !important;}
+.competitor-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;margin-bottom:16px;}
+.competitor-content{font-size:13px;color:#444441;line-height:1.6;}
+.competitor-content b{color:#A32D2D;}
+.impact-row{border-radius:10px;overflow:hidden;margin-bottom:8px;display:flex;flex-direction:column;}
+.impact-label{width:100%;box-sizing:border-box;padding:8px 12px;text-align:left;font-size:11px;font-weight:600;}
+.impact-label.short{background:#FAEEDA;color:#854F0B;}
+.impact-label.mid{background:#E6F1FB;color:#0C447C;}
+.impact-label.ai{background:#EEEDFE;color:#3C3489;}
+.impact-content{padding:10px 12px;font-size:13px;line-height:1.6;color:#2C2C2A;background:#F1EFE8;flex:1;}
+.impact-content b{color:#A32D2D;}
+.source-note{font-size:11px;color:#888780;margin-bottom:8px;line-height:1.5;}
+.source-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.source-card a{color:#185FA5;text-decoration:none;font-size:12px;line-height:1.5;}
+@media(min-width:600px){
+.impact-row{flex-direction:row;}
+.impact-label{width:90px;min-width:90px;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px 4px;word-break:keep-all;}
+}
+</style>
+<div class="wrap">
+  <div class="summary-card">
+    <div class="summary-label">🔥 핵심 한줄 요약</div>
+    <div class="summary-body">금융위, 2027년 1월 AI 지급지시업 실증 추진…거래 승인·권한·책임 통제 기준 마련</div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">📌 무슨 일이 일어나고 있나</div>
+    <div class="event-card">
+      <div class="event-text">금융위원회는 금융권 AX 추진방안에 따라 2027년 1월부터 규제 샌드박스로 지급지시업 실증을 추진하고, 상반기 전자금융거래법 개정에 나설 방침이다.</div>
+    </div>
+    <div class="event-card">
+      <div class="event-text">금융위는 AI에 위임하는 권한의 범위·조건·한도와 판단 근거·결과 기록, 오류 발생 시 단계별 책임을 규정하고 거래 지시의 최종 실행 전 이용자 승인을 의무화할 방침이다.</div>
+    </div>
+    <div class="event-card" style="margin-bottom:16px;">
+      <div class="event-text">금융위는 AI·SaaS·블록체인 테스트를 위한 망분리 규제 예외 확대와 보안역량을 갖춘 금융회사의 망분리 규제 해제를 검토하고, 안전한 데이터 활용 기준을 전제로 데이터 규제 개선도 계획하고 있다.</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">💥 핵심 인사이트</div>
+    <div class="insight-opportunity">
+      <div class="insight-title"><b>기회 요인</b></div>
+      <div class="insight-content">기획형 샌드박스를 통한 AI 금융거래 실증과 망분리 예외 확대가 추진되면서 AI·SaaS 활용 범위가 넓어질 수 있는 제도적 조건이 제시됐다.</div>
+    </div>
+    <div class="insight-risk">
+      <div class="insight-title"><b>위협/리스크 요인</b></div>
+      <div class="insight-content">AI 에이전트 거래에는 권한·한도 관리, 이용자 최종 승인, 판단 기록 및 오류 발생 시 책임 구분이 요구되며 API 접근 주체 식별·통제도 보안 쟁점으로 부상했다.</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">🏢 경쟁사 동향</div>
+    <div class="competitor-card">
+      <div class="competitor-content">토스증권은 오픈 API 기반 주식거래에서 AI 자동매매 이용 사례가 나타남에 따라 접속 후 행동을 시간순으로 분석하는 보안체계를 고도화하고, 머신러닝 기반 이상행위 탐지 기술을 자체 개발했다. 베스핀글로벌은 한 생명보험사에서 문서 정비 자동화와 심사 담당자 질의응답 AI 서비스를 구축했으며, 기사에서 답변 수용도 85%가 제시됐다.</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">🎯 영향도 분석</div>
+    <div class="impact-row">
+      <div class="impact-label short"><b>단기 (3개월 이내)</b></div>
+      <div class="impact-content"><b>변화</b> 2027년 1월 AI 지급지시업 샌드박스 실증 추진<br><b>확인</b> 금융위 샌드박스 실증 범위, 권한·한도·최종승인·책임 기준<br><b>관련 업무</b> 전자금융거래, AI 에이전트, API 인증·권한 및 거래기록 관리</div>
+    </div>
+    <div class="impact-row" style="margin-bottom:16px;">
+      <div class="impact-label mid"><b>중기 (3개월~1년)</b></div>
+      <div class="impact-content"><b>변화</b> 망분리·데이터 규제 개선 및 전자금융업 체계 개편 추진<br><b>확인</b> 전자금융거래법 개정 내용, 망분리 예외 대상·해제 요건, 안전한 데이터 활용 기준<br><b>관련 업무</b> 금융 IT 인프라, SaaS·AI 도입, 개인신용정보 및 정보보호 관리</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">🔗 출처 기사</div>
+    <div class="source-card"><a href="https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612131310398570059" target="_blank">→ [금융권 AX의 빛과그림자]AI 비서에 금융거래 맡기는 시대 열린다</a></div>
+    <div class="source-card"><a href="https://www.etnews.com/20261213000046" target="_blank">→ AI 에이전트에 기업 부담 커져…접근 차단에 API 보안 부상</a></div>
+    <div class="source-card"><a href="https://www.fnnews.com/news/202612131859356152" target="_blank">→ "해킹 막던 금융권 망분리… AI시대엔 변화 필요하죠"[fn 이사람]</a></div>
+    <div class="source-card"><a href="https://www.mt.co.kr/tech/2026/12/14/2026121015104610820" target="_blank">→ "엄마한테 100만원 보내줘"…AI가 엉뚱한 데 보내면 어쩌죠?</a></div>
+  </div>
+</div>
