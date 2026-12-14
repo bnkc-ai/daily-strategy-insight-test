@@ -1,0 +1,132 @@
+<style>
+body{background:#F5F4F0;font-family:-apple-system,'Malgun Gothic',sans-serif;}
+.wrap{max-width:100%;margin:0;padding:0;}
+.section{margin-bottom:16px;}
+.section-title{font-size:13px;font-weight:600;color:#2C2C2A;margin-bottom:8px;}
+.summary-card{background:#FCEBEB;border-left:4px solid #A32D2D;border-radius:0;padding:14px 16px;margin-bottom:16px;}
+.summary-label{font-size:11px;font-weight:600;color:#A32D2D;margin-bottom:6px;}
+.summary-body{font-size:15px;line-height:1.6;color:#501313;}
+.event-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;border-left:3px solid #888780;margin-bottom:8px;}
+.event-text{font-size:13px;line-height:1.6;color:#2C2C2A;}
+.event-text b{color:#A32D2D;}
+.insight-opportunity{background:#E1F5EE;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.insight-risk{background:#FCEBEB;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.insight-title{font-size:11px;font-weight:600;margin-bottom:4px;}
+.insight-opportunity .insight-title{color:#0F6E56;}
+.insight-risk .insight-title{color:#A32D2D;}
+.insight-content{font-size:13px;line-height:1.6;color:#2C2C2A;}
+.insight-risk b{color:#A32D2D;}
+.timeline{position:relative;padding-left:20px;margin-bottom:16px;}
+.timeline::before{content:'';position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:#D3D1C7;}
+.tl-item{position:relative;margin-bottom:12px;}
+.tl-item:last-child{margin-bottom:0;}
+.tl-dot{position:absolute;left:-20px;top:6px;width:14px;height:14px;border-radius:50%;}
+.tl-dot.short{background:#A32D2D;}
+.tl-dot.mid{background:#BA7517;}
+.tl-dot.long{background:#185FA5;}
+.tl-label{font-size:11px;font-weight:600;margin-bottom:3px;}
+.tl-label.short{color:#A32D2D;}
+.tl-label.mid{color:#BA7517;}
+.tl-label.long{color:#185FA5;}
+.tl-content{font-size:12px !important;line-height:1.5;border-radius:8px !important;padding:8px 10px !important;}
+.tl-content.short{background:#FCEBEB !important;color:#501313 !important;}
+.tl-content.mid{background:#FAEEDA !important;color:#633806 !important;}
+.tl-content.long{background:#E6F1FB !important;color:#0C447C !important;}
+.competitor-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;margin-bottom:16px;}
+.competitor-content{font-size:13px;color:#444441;line-height:1.6;}
+.competitor-content b{color:#A32D2D;}
+.impact-row{border-radius:10px;overflow:hidden;margin-bottom:8px;display:flex;flex-direction:column;}
+.impact-label{width:100%;padding:8px 12px;text-align:left;font-size:11px;font-weight:600;box-sizing:border-box;}
+.impact-label.short{background:#FAEEDA;color:#854F0B;}
+.impact-label.mid{background:#E6F1FB;color:#0C447C;}
+.impact-label.ai{background:#EEEDFE;color:#3C3489;}
+.impact-content{padding:10px 12px;font-size:13px;line-height:1.6;color:#2C2C2A;background:#F1EFE8;flex:1;}
+.impact-content b{color:#A32D2D;}
+.source-note{font-size:11px;color:#888780;margin-bottom:8px;line-height:1.5;}
+.source-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.source-card a{color:#185FA5;text-decoration:none;font-size:12px;line-height:1.5;}
+@media(min-width:600px){
+.impact-row{flex-direction:row;}
+.impact-label{width:90px;min-width:90px;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px 4px;word-break:keep-all;}
+}
+</style>
+<div class="wrap">
+  <div class="summary-card">
+    <div class="summary-label">🔥 핵심 한줄 요약</div>
+    <div class="summary-body">5대 은행 기업대출 7.83% 증가 속 중소기업 순증액의 90%가 법인대출에 집중</div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">📌 무슨 일이 일어나고 있나</div>
+    <div class="event-card">
+      <div class="event-text">5대 은행의 2026년 11월 말 기업대출 잔액은 910조8300억원으로 2025년 말보다 7.83% 증가했다. 중소법인대출은 373조9700억원으로 6.85% 늘었지만 개인사업자대출은 327조800억원으로 0.82% 증가하는 데 그쳤다.</div>
+    </div>
+    <div class="event-card">
+      <div class="event-text">한국무역보험공사는 정부·은행·대기업과 협력해 9조원 규모의 중소·중견기업 금융지원 기반을 마련했다. 2026년 11월까지 수출패키지우대금융은 3497개사에 2조8097억원, 수출공급망강화보증은 236개사에 8572억원을 지원했다.</div>
+    </div>
+    <div class="event-card" style="margin-bottom:16px;">
+      <div class="event-text">DL이앤씨의 2026년 9월 말 정비사업 PF 보증부 대출잔액은 7561억원으로 2025년 말 대비 21.3% 감소했다. 회사는 북아현2구역의 2311억원 차환과 관련해 대출한도의 120%인 2773억원을 보증하기로 결정했다.</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">💥 핵심 인사이트</div>
+    <div class="insight-opportunity">
+      <div class="insight-title"><b>기회 요인</b></div>
+      <div class="insight-content">무보의 상생 무역금융은 은행·대기업 등의 기금 출연을 기반으로 추천 중소·중견기업에 보증과 우대금융을 제공한다. 기업 설문에서도 자금 부족 기업의 52.9%가 금융기관 차입을 최우선 조달 방안으로 꼽아 운전자금·설비투자 관련 차입 수요가 확인됐다.</div>
+    </div>
+    <div class="insight-risk">
+      <div class="insight-title"><b>위협/리스크 요인</b></div>
+      <div class="insight-content">한경협 조사에서 응답 기업의 34.0%가 영업활동 자금만으로 경영 재원 마련이 어렵다고 답했고, 33.7%는 높은 차입금리·이자비용을 최대 애로로 꼽았다. 개인사업자는 재무·현금흐름 자료 부족과 변동성 때문에 신용위험 평가 부담이 크다는 은행권 설명도 나왔다.</div>
+    </div>
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-dot short"></div>
+        <div class="tl-label short">단기</div>
+        <div class="tl-content short">북아현2구역 채무보증이 시작되는 2026년 12월 15일 이후 차환 실행과 PF 보증잔액 변화를 확인할 필요가 있다.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot mid"></div>
+        <div class="tl-label mid">중기</div>
+        <div class="tl-content mid">2027년 제조AI·지역상생금융 확대에 따른 무보의 지원 대상·보증 조건과 실제 공급 실적을 확인할 필요가 있다.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot long"></div>
+        <div class="tl-label long">장기</div>
+        <div class="tl-content long">기사에서 확정된 1년 이후 시행·만기 일정은 해당 없음.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">🏢 경쟁사 동향</div>
+    <div class="competitor-card">
+      <div class="competitor-content">금일 수집 기사 검토 결과, 현재 부서와 키워드에 실질적으로
+관련된 경쟁사 동향은 별도로 확인되지 않았습니다.</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">🎯 영향도 분석</div>
+    <div class="impact-row">
+      <div class="impact-label short"><b>단기 기회/리스크</b></div>
+      <div class="impact-content">• 5대 은행 중소법인·개인사업자 대출잔액 및 증가율 — 기업·중소기업 여신 수요의 차주별 흐름 확인<br>• 정비사업 PF 차환 규모·보증비율·상환 여부 — PF 여신 및 보증부 익스포저 관리 참고</div>
+    </div>
+    <div class="impact-row">
+      <div class="impact-label mid"><b>중기 고려사항</b></div>
+      <div class="impact-content">• 무보 상생 무역금융의 2027년 지원 대상·보증조건·공급실적 — 수출 중소·중견기업 정책금융 연계 동향 확인<br>• 기업 운전자금·설비투자 수요 및 차입비용 조사 — 기업여신 수요와 상환부담 변화 확인</div>
+    </div>
+    <div class="impact-row" style="margin-bottom:16px;">
+      <div class="impact-label ai"><b>AI 분석 제안</b></div>
+      <div class="impact-content">• 기업 차주의 매출채권·재고·영업현금흐름 지표 — 운전자금 여신의 상환재원 변화 비교<br>• 건설사 공시상 PF 보증부 대출·채무보증·대여약정 추이 — 정비사업 PF 신용공여 구조 비교</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">🔗 출처 기사</div>
+    <div class="source-card"><a href="http://www.inews24.com/view/2037096" target="_blank">→ 기업대출 확대에도 개인사업자 '소외'⋯5대 은행 증가율 0%대</a></div>
+    <div class="source-card"><a href="https://www.segye.com/newsView/20261214510277?OutUrl=naver" target="_blank">→ 무보, 민관 협력으로 9조원 규모 상생금융 기반 마련</a></div>
+    <div class="source-card"><a href="https://www.bloter.net/news/articleView.html?idxno=681329" target="_blank">→ DL이앤씨, 정비사업 PF 보증 20% 축소…수주역량 확대</a></div>
+    <div class="source-card"><a href="https://www.mt.co.kr/industry/2026/12/15/2026121414482019847" target="_blank">→ 매출 부진에 고금리까지…기업 3곳 중 1곳 "자체 자금 부족"</a></div>
+  </div>
+</div>
